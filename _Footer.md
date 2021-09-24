@@ -1,1 +1,1 @@
-[Go to home page](https://github.com/Nice3point/RevitTemplates/wiki)
+[Go back to home page](https://github.com/Nice3point/RevitTemplates/wiki)
