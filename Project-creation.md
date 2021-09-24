@@ -2,6 +2,7 @@
 [![Project creation](http://dl3.joxi.net/drive/2021/09/25/0037/1994/2467786/86/3aacea21b2.png)](https://drive.google.com/open?id=101zLaZTd1xedjzYB-e3C72ZkZDClObqC&authuser=nice3point%40gmail.com&usp=drive_fs)
 
 # Important
+* If your project name is different from the solution name, change the **MainProjectName** property in the **build/Build.Properties.cs** file
 * Before building the project, you need to edit the solution file.
   Make sure that the Installer project is built only in the Installer configuration, remove lines from other configurations.
   Below are examples of solution and projects configurations:
