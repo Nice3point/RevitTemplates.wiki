@@ -1,2 +1,0 @@
-# **To explore, watch the video at the link below:**
-[![Changing Revit Versions](http://dl3.joxi.net/drive/2021/09/25/0037/1994/2467786/86/ad77910dbd.png)](https://drive.google.com/open?id=10ExKV6E8F3I24GhSYumASG9FNzXUa6Oo&authuser=nice3point%40gmail.com&usp=drive_fs)
