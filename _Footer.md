@@ -1,1 +1,0 @@
-Documentation pages are on the right
