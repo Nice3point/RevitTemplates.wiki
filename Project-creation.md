@@ -1,2 +1,20 @@
 # **To explore, watch the video at the link below:**
 [![Project creation](http://dl3.joxi.net/drive/2021/09/25/0037/1994/2467786/86/3aacea21b2.png)](https://drive.google.com/open?id=101zLaZTd1xedjzYB-e3C72ZkZDClObqC&authuser=nice3point%40gmail.com&usp=drive_fs)
+
+# Important
+* Before building the project, you need to edit the solution file.
+  Make sure that the Installer project is built only in the Installer configuration, remove lines from other configurations.
+  Below are examples of solution and projects configurations:
+
+  | Section             | Example configurations               |
+  | ------------------- | ------------------------------------ |
+  | Solution            | ![](https://i.imgur.com/LnnjYYu.png) |
+  | Installer project   | ![](https://i.imgur.com/uW9Wxjp.png) ![](https://i.imgur.com/OhVDh6m.png) |
+  | Main project        | ![](https://i.imgur.com/XpxVFcB.png) ![](https://i.imgur.com/53auQ0K.png) ![](https://i.imgur.com/TuVKQrZ.png)|
+
+* Remove all unnecessary configurations from the solution, the **build** project should not build. The solution file
+  might look like this:
+
+  | File   | Example                              |
+  | ------ | ------------------------------------ |
+  | .sln   | ![](https://i.imgur.com/3VQQtwQ.png) |
