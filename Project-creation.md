@@ -1,6 +1,11 @@
 # **To explore, watch the video at the link below:**
 [![Project creation](http://dl3.joxi.net/drive/2021/09/25/0037/1994/2467786/86/3aacea21b2.png)](https://drive.google.com/open?id=101zLaZTd1xedjzYB-e3C72ZkZDClObqC&authuser=nice3point%40gmail.com&usp=drive_fs)
 
+# Description
+For Nuke to work in terminal run the following command:
+
+`dotnet tool install Nuke.GlobalTool --global`
+
 # Important
 * If your project name is different from the solution name, change the **MainProjectName** property in the **build/Build.Properties.cs** file
 * Before building the project, you need to edit the solution file.
