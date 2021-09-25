@@ -4,5 +4,5 @@
 * [Installer creation](https://github.com/Nice3point/RevitTemplates/wiki/Installer-creation)
 * [Changing Revit versions](https://github.com/Nice3point/RevitTemplates/wiki/Changing-Revit-versions)
 * [Autodesk store bundle creation](https://github.com/Nice3point/RevitTemplates/wiki/Autodesk-store-bundle-creation)
-* [Connect CI](https://github.com/Nice3point/RevitTemplates/wiki/Connect-CI)
 * [Merging and adding third party DLLs](https://github.com/Nice3point/RevitTemplates/wiki/Merging-and-adding-third-party-DLLs)
+* [Connect CI](https://github.com/Nice3point/RevitTemplates/wiki/Connect-CI)
