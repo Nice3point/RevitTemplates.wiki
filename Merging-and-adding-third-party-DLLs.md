@@ -13,7 +13,9 @@ Adding additional files:
 
 Remember to use wildcards when adding libraries with similar names.
 For example for a template 
+
 `<AdditionalDll Include="$(TargetDir)System*.dll"/>`
+
 all libraries starting with **System** will be copied:
 
 ![Copied](http://dl3.joxi.net/drive/2021/09/25/0037/1994/2467786/86/ea7a0fae72.png)
