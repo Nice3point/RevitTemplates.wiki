@@ -8,4 +8,5 @@
 * [Installer creation](https://github.com/Nice3point/RevitTemplates/wiki/Installer-creation)
 * [Autodesk store bundle creation](https://github.com/Nice3point/RevitTemplates/wiki/Autodesk-store-bundle-creation)
 * [Merging and adding third party DLLs](https://github.com/Nice3point/RevitTemplates/wiki/Merging-and-adding-third-party-DLLs)
+* [Build a modular solution](https://github.com/Nice3point/RevitTemplates/wiki/Build-a-modular-solution)
 * [Connect CI](https://github.com/Nice3point/RevitTemplates/wiki/Connect-CI)
