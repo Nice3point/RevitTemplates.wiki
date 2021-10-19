@@ -9,4 +9,4 @@
 * [Autodesk store bundle creation](https://github.com/Nice3point/RevitTemplates/wiki/Autodesk-store-bundle-creation)
 * [Merging and adding third party DLLs](https://github.com/Nice3point/RevitTemplates/wiki/Merging-and-adding-third-party-DLLs)
 * [Build a modular solution](https://github.com/Nice3point/RevitTemplates/wiki/Build-a-modular-solution)
-* [Continuous Integration](https://github.com/Nice3point/RevitTemplates/wiki/Connect-CI)
+* [Continuous Integration](https://github.com/Nice3point/RevitTemplates/wiki/Continuous-Integration)
