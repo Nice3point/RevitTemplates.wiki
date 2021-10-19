@@ -1,5 +1,5 @@
 # **To explore, watch the video at the link below:**
-[![Project creation](http://dl3.joxi.net/drive/2021/09/25/0037/1994/2467786/86/3aacea21b2.png)](https://drive.google.com/open?id=101zLaZTd1xedjzYB-e3C72ZkZDClObqC&authuser=nice3point%40gmail.com&usp=drive_fs)
+[![Project creation](http://dl3.joxi.net/drive/2021/09/25/0037/1994/2467786/86/3aacea21b2.png)](https://youtu.be/rtXuZ_QYXxg)
 
 # Description
 * If you do not need a build system and installers, just create a new project based on the **Revit AddIn** template using the familiar tools of your IDE.
