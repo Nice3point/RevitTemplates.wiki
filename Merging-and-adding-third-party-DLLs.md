@@ -1,5 +1,5 @@
 # **To explore, watch the video at the link below:**
-[![Autodesk store bundle creation](http://dl4.joxi.net/drive/2021/09/25/0037/1994/2467786/86/e8736797e3.png)](https://youtu.be/NQ4ILmLoE7o)
+[![Autodesk store bundle creation](http://dl4.joxi.net/drive/2021/09/25/0037/1994/2467786/86/e8736797e3.png)](https://www.youtube.com/watch?v=NQ4ILmLoE7o&list=PLERc90e9mgiXwgwDbozGl3Z0k99OBL3KQ)
 
 # Description
 Merging:
