@@ -2,7 +2,7 @@
 * [Installation](https://github.com/Nice3point/RevitTemplates/wiki/Installation)
 * [Project creation](https://github.com/Nice3point/RevitTemplates/wiki/Project-creation)
 * [Debugging](https://github.com/Nice3point/RevitTemplates/wiki/Debugging)
-* [Changing Revit versions](https://github.com/Nice3point/RevitTemplates/wiki/Changing-Revit-versions)
+* [Multiple Revit Versions](https://github.com/Nice3point/RevitTemplates/wiki/Multiple-Revit-Versions)
 
 # Advanced
 * [Installer creation](https://github.com/Nice3point/RevitTemplates/wiki/Installer-creation)
