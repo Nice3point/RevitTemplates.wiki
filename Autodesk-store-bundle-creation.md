@@ -3,4 +3,4 @@
 
 # Description
 
-You only need to create additional Store configuration if your code will differ from the main release, for example, you want to verify the authenticity of a license. You only need to create additional **Store** configuration if your code will differ from the main release, for example, you want to verify the authenticity of a license. Otherwise, clear the **BundleConfiguration** constant in the **Build/Build.Properties.cs** file
+You only need to create additional **Store** configuration if your code will differ from the main release, for example, you want to verify the authenticity of a license. Otherwise, clear the **BundleConfiguration** constant in the **Build/Build.Properties.cs** file
