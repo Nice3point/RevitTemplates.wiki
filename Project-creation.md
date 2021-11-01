@@ -6,7 +6,7 @@
 * For Nuke to work in terminal run the following command: `dotnet tool install Nuke.GlobalTool --global`
 
 # Important
-* If your project name is different from the solution name, change the **MainProjectName** property in the **build/Build.Properties.cs** file
+* If your project name is different from the solution name, change the **Projects** property in the **build/Build.Properties.cs** file
 * Before building the project, you need to edit the solution file.
   Make sure that the Installer project is built only in the Installer configuration, remove lines from other configurations.
   Below are examples of solution and projects configurations:
