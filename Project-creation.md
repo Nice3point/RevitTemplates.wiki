@@ -13,12 +13,17 @@
 | Application Project | `dotnet new revit-addin -n RevitAddIn`    |
 | Command Project     | `dotnet new revit-addin -n RevitAddIn -C` |
 
-**RevitAddIn** - the name of your project
+**RevitAddIn** - the name of your project.
 
 # Description
 
 * If you do not need a build system and installers, just create a new project based on the **Revit AddIn** template using the familiar tools of your IDE.
-* For Nuke to work in terminal run the following command: `dotnet tool install Nuke.GlobalTool --global`
+* For Nuke to work in terminal run the following command: `dotnet tool install Nuke.GlobalTool --global`.
+
+Useful dotnet commands:
+* To view the list of installed templates run the following command: `dotnet new revit -l`.
+* To view the options available when creating a project run the following command: `dotnet new revit-addin -h`.
+* To view the versions of installed templates run the following command: `dotnet new -u`.
 
 # Important
 
