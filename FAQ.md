@@ -1,5 +1,3 @@
-﻿# FAQ
-
 Q: Why should I use the terminal to create a solution?
 
 A: IDEs such as **JetBrains Rider** do not currently support creating projects based on the **Item template**. If your IDE has such support, you can create a solution using standard tools without using the terminal.
