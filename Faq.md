@@ -1,4 +1,4 @@
-﻿#FAQ
+﻿# FAQ
 
 Q: Why should I use the terminal to create a solution?
 
