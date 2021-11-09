@@ -1,5 +1,8 @@
 # **To explore, watch the video at the link below:**
-[![Project creation](http://dl3.joxi.net/drive/2021/09/25/0037/1994/2467786/86/3aacea21b2.png)](https://www.youtube.com/watch?v=rtXuZ_QYXxg&list=PLERc90e9mgiXwgwDbozGl3Z0k99OBL3KQ)
+  | Video            | Link                                    |
+  | ------------------- | ------------------------------------------ |
+  | Application Project | [<img src="http://dl3.joxi.net/drive/2021/09/25/0037/1994/2467786/86/3aacea21b2.png" width="500"/>](https://www.youtube.com/watch?v=xctgRrpPQ6U&list=PLERc90e9mgiXwgwDbozGl3Z0k99OBL3KQ) |
+  | Command Project     | [<img src="http://dl4.joxi.net/drive/2021/11/09/0037/1994/2467786/86/1a774baa09.png" width="500"/>](https://www.youtube.com/watch?v=MEQZfyF3Xuo&list=PLERc90e9mgiXwgwDbozGl3Z0k99OBL3KQ) |
 
 # Terminal commands
   | Template            | Command                                    |
