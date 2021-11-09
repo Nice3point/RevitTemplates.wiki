@@ -1,18 +1,21 @@
 # **To explore, watch the video at the link below:**
+
 [![Autodesk store bundle creation](http://dl4.joxi.net/drive/2021/09/25/0037/1994/2467786/86/e8736797e3.png)](https://www.youtube.com/watch?v=NQ4ILmLoE7o&list=PLERc90e9mgiXwgwDbozGl3Z0k99OBL3KQ)
 
 # Description
+
 Merging:
+
 * Release build: all files marked as **AddinDll** will be merged into one file.
 * Debug build: all files marked as **AddinDll** will be copied without merging.
 
 Adding additional files:
+
 * Add a new tag such as **AdditionalDll**.
 * Mark the files you want to copy with them.
 * Add a new Copy command with this tag.
 
-Remember to use wildcards when adding libraries with similar names.
-For example for a template 
+Remember to use wildcards when adding libraries with similar names. For example for a template
 
 `<AdditionalDll Include="$(TargetDir)System*.dll"/>`
 
