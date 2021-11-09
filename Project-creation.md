@@ -11,7 +11,7 @@
 | ------------------- | ----------------------------------------- |
 | Solution            | `dotnet new revit-sln -n RevitAddIn`      |
 | Application Project | `dotnet new revit-addin -n RevitAddIn`    |
-| Command Project     | `dotnet new revit-addin -n RevitAddIn -C` |
+| Command Project     | `dotnet new revit-addin -n RevitAddIn -A Command` |
 
 **RevitAddIn** - the name of your project.
 
