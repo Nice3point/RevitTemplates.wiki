@@ -1,6 +1,15 @@
 # **To explore, watch the video at the link below:**
 [![Project creation](http://dl3.joxi.net/drive/2021/09/25/0037/1994/2467786/86/3aacea21b2.png)](https://www.youtube.com/watch?v=rtXuZ_QYXxg&list=PLERc90e9mgiXwgwDbozGl3Z0k99OBL3KQ)
 
+# Terminal commands
+  | Template            | Command                                    |
+  | ------------------- | ------------------------------------------ |
+  | Solution            | `dotnet new revit-sln -n RevitAddIn`      |
+  | Application Project | `dotnet new revit-addin -n RevitAddIn`    |
+  | Command Project     | `dotnet new revit-addin -n RevitAddIn -C` |
+
+**RevitAddIn** - the name of your project
+
 # Description
 * If you do not need a build system and installers, just create a new project based on the **Revit AddIn** template using the familiar tools of your IDE.
 * For Nuke to work in terminal run the following command: `dotnet tool install Nuke.GlobalTool --global`
