@@ -1,38 +1,97 @@
 Projects can be created both in the IDE and using the command line. But there is a limitation. Some IDEs do not support options when creating a project, and they will be created
 with default settings. Therefore, using the command line is preferred. It's simple, believe me.
 
+To view installed templates, enter the command: `dotnet new revit -l`
 
+<img src="http://dl4.joxi.net/drive/2021/11/17/0037/1994/2467786/86/c6808c0a7b.png"/>
 
-# Terminal commands
+The second column contains the name by which the template can be created. You can add `-h` to the command to view information about the template. To make it look
+like `dotnet new revit-sln -h`.
 
-| Template            | Command                                   |
-| ------------------- | ----------------------------------------- |
-| Solution            | `dotnet new revit-sln -n RevitAddIn`      |
-| Application Project | `dotnet new revit-addin -n RevitAddIn`    |
-| Command Project     | `dotnet new revit-addin -n RevitAddIn -C` |
+<img src="http://dl3.joxi.net/drive/2021/11/17/0037/1994/2467786/86/2a85dc000e.png"/>
 
-**RevitAddIn** - the name of your project.
+You will see the available commands available when creating a template. They are needed so that your project is not cluttered with all unnecessary files. Your new project will be
+configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The text is not case sensitive.
+The default values are also indicated. If you do not write this parameter, the project will be created with this value.
 
-Useful dotnet commands:
+# Solution template parameters
 
-* To view the list of installed templates run the following command: `dotnet new revit -l`.
-* To view the options available when creating a project run the following command: `dotnet new revit-addin -h`.
-* To view the versions of installed templates run the following command: `dotnet new -u`.
+<table>
+    <thead>
+        <tr>
+            <th>Short name</th>
+            <th>Values</th>
+            <th>Description</th>
+            <th>Default value</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan="3">-P</td>
+            <td>None</td>
+            <td>The pipeline is not created. Build the package only on the local machine.</td>
+            <td rowspan="3">GitHub</td>
+        </tr>
+        <tr>
+            <td>Azure</td>
+            <td>Azure DevOps pipeline</td>
+        </tr>
+        <tr>
+            <td>GitHub</td>
+            <td>GitHub Actions pipeline</td>
+        </tr>
+        <tr>
+            <td rowspan="2">-B</td>
+            <td>true</td>
+            <td>Target for Nuke and solution configuration will be created. Required to create a bundle for publishing a package to the Autodesk Store.</td>
+            <td rowspan="2">false</td>
+        </tr>
+        <tr>
+            <td>false</td>
+            <td>Support disabled</td>
+        </tr>
+    </tbody>
+</table>
+
+# AddIn template  parameters
+
+<table>
+    <thead>
+        <tr>
+            <th>Short name</th>
+            <th>Values</th>
+            <th>Description</th>
+            <th>Default value</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan="2">-A</td>
+            <td>Application</td>
+            <td>Registers plugin in .addin file as &lt;AddIn Type="Application"&gt;</td>
+            <td rowspan="2">Application</td>
+        </tr>
+        <tr>
+            <td>Command</td>
+            <td>Registers plugin in .addin file as &lt;AddIn Type="Command"&gt;</td>
+        </tr>
+    </tbody>
+</table>
+
+Use the standard option -n to specify the project name. For example the command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a solution called RevitAddIn where
+projects can be built on Azure and published on the Autodesk Store.
+
+If you used the command line to create, do not forget to connect the project to your solution:
+<img src="http://dl4.joxi.net/drive/2021/11/17/0037/1994/2467786/86/3c957024f4.png"/>
 
 # Important
 
 * If your project name is different from the solution name, change the **Projects** property in the **build/Build.Properties.cs** file
-* Before building the project, you need to edit the solution file. Make sure that the Installer project is built only in the Installer configuration, remove lines from other
-  configurations. Below are examples of solution and projects configurations:
+* Before building the project, you need to edit the solution file. The **Build** project should not build. Make sure that the **Installer project** is built only in the **Installer
+  configuration**. Below are examples of solution and projects configurations:
 
 | Section             | Example configurations               |
 | ------------------- | ------------------------------------ |
 | Solution            | ![](https://i.imgur.com/LnnjYYu.png) |
 | Installer project   | ![](https://i.imgur.com/uW9Wxjp.png) ![](https://i.imgur.com/OhVDh6m.png) |
 | Main project        | ![](https://i.imgur.com/XpxVFcB.png) ![](https://i.imgur.com/53auQ0K.png) ![](https://i.imgur.com/TuVKQrZ.png)|
-
-* Remove all unnecessary configurations from the solution, the **build** project should not build. The solution file might look like this:
-
-| File   | Example                              |
-| ------ | ------------------------------------ |
-| .sln   | ![](https://i.imgur.com/3VQQtwQ.png) |

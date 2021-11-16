@@ -1,10 +1,10 @@
 # Basic
 
 * [Installation](https://github.com/Nice3point/RevitTemplates/wiki/Installation)
+* [Templates](https://github.com/Nice3point/RevitTemplates/wiki/Templates)
 * [Project creation](https://github.com/Nice3point/RevitTemplates/wiki/Project-creation)
 * [Debugging](https://github.com/Nice3point/RevitTemplates/wiki/Debugging)
 * [Multiple Revit Versions](https://github.com/Nice3point/RevitTemplates/wiki/Multiple-Revit-Versions)
-* [FAQ](https://github.com/Nice3point/RevitTemplates/wiki/FAQ)
 
 # Advanced
 
