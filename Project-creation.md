@@ -14,8 +14,8 @@ You will see the available commands available when creating a template. They are
 configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The text is not case sensitive.
 The default values are also indicated. If you do not write this parameter, the project will be created with this value.
 
-Use the standard option `-n` to specify the project name. For example the command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a solution called RevitAddIn where
-projects can be built on Azure and published on the Autodesk Store.
+Use the standard option `-n` to specify the project name. For example the command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a solution called RevitAddIn
+where projects can be built on Azure and published on the Autodesk Store.
 
 # Solution template parameters
 
