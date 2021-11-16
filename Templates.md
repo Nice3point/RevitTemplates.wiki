@@ -4,7 +4,6 @@ The template contains:
 - **Installer** project.
 - **Nuke** build system.
 - Run configurations for **JetBrains Rider**.
-- Run configurations for **JetBrains Rider**.
 - Auxiliary files like **.gitignore**, **Readme.md**, which are usually created in each solution.
 - Pipelines.
 
