@@ -1,3 +1,20 @@
-# **To explore, watch the video at the link below:**
+##Install Package
+The templates are supplied as a Nuget package, the installation commands can be found: https://www.nuget.org/packages/Nice3point.Revit.Templates
 
-[![Installation](http://dl3.joxi.net/drive/2021/09/25/0037/1994/2467786/86/0fb915c9ab.png)](https://www.youtube.com/watch?v=GgsV1_F35Ic&list=PLERc90e9mgiXwgwDbozGl3Z0k99OBL3KQ)
+Or use the universal one, which will install the latest version:
+```
+  dotnet new -i Nice3point.Revit.Templates
+```
+Open Command Prompt, Powershell, or another terminal, paste the command and press Enter.
+
+##Install .Net SDK
+Go to the website https://dotnet.microsoft.com/download, click the big blue button **"Download .NET SDK x64"** in the center of the screen, download and install the package. It is needed to build the project.
+
+##Install Nuke Global Tool
+
+To run the Nuke build system on your local machine, enter the following command:
+```
+dotnet tool install Nuke.GlobalTool --global
+```
+
+If you plan to build only on the server, you do not need this command.
