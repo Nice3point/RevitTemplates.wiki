@@ -87,7 +87,7 @@ If you used the command line to create, do not forget to connect the project to 
 
 # Important
 
-* If your project name is different from the solution name, change the **Projects** property in the **build/Build.Properties.cs** file
+* If your project name is different from the solution name, change the **Projects** property in the **Build/Build.Properties.cs** file
 * Before building the project, you need to edit the solution file. The **Build** project should not build. Make sure that the **Installer project** is built only in the **Installer
   configuration**. Below are examples of solution and projects configurations:
 
