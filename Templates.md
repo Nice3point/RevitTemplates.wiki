@@ -8,7 +8,7 @@ The template contains:
 - Pipelines.
 
 A solution based on this template cannot currently be built using Visual Studio and Rider. These IDEs only allow you to create a project.
-Use the help from next [article](https://github.com/Nice3point/RevitTemplates/wiki/Templates) to create a solution.
+Use the help from next [article](https://github.com/Nice3point/RevitTemplates/wiki/Project-creation) to create a solution.
 
 # AddIn template
 
