@@ -22,8 +22,9 @@ where projects can be built on Azure and published on the Autodesk Store.
 <table>
     <thead>
         <tr>
-            <th>Short name</th>
-            <th>Values</th>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Value</th>
             <th>Description</th>
             <th>Default value</th>
         </tr>
@@ -31,8 +32,9 @@ where projects can be built on Azure and published on the Autodesk Store.
     <tbody>
         <tr>
             <td rowspan="3">-P</td>
+            <td rowspan="3">CI/CD pipeline</td>
             <td>None</td>
-            <td>The pipeline is not created. Build the package only on the local machine.</td>
+            <td>Without a pipeline. Build the package only on the local machine.</td>
             <td rowspan="3">GitHub</td>
         </tr>
         <tr>
@@ -45,8 +47,9 @@ where projects can be built on Azure and published on the Autodesk Store.
         </tr>
         <tr>
             <td rowspan="2">-B</td>
+            <td rowspan="2">Build a Bundle for Publishing to Autodesk Store</td>
             <td>true</td>
-            <td>Target for Nuke and solution configuration will be created. Required to create a bundle for publishing a package to the Autodesk Store.</td>
+            <td>Support enabled</td>
             <td rowspan="2">false</td>
         </tr>
         <tr>
