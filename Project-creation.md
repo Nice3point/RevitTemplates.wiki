@@ -19,6 +19,8 @@ where projects can be built on Azure and published on the Autodesk Store.
 
 # Solution template parameters
 
+Template name: **revit-sln**
+
 <table>
     <thead>
         <tr>
@@ -60,6 +62,8 @@ where projects can be built on Azure and published on the Autodesk Store.
 </table>
 
 # AddIn template  parameters
+
+Template name: **revit-addin**
 
 <table>
     <thead>
