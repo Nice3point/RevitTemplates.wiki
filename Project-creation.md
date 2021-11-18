@@ -11,10 +11,13 @@ like `dotnet new revit-sln -h`.
 <img src="http://dl3.joxi.net/drive/2021/11/17/0037/1994/2467786/86/2a85dc000e.png"/>
 
 You will see the available commands available when creating a template. They are needed so that your project is not cluttered with all unnecessary files. Your new project will be
-configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The text is not case sensitive.
+configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The parameter value is not case sensitive. The parameter name is case sensitive, -p and -P are different.
 The default values are also indicated. If you do not write this parameter, the project will be created with this value.
 
-Use the standard option `-n` to specify the project name. For example the command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a solution called RevitAddIn
+Use the standard option `-n` to specify the project name.
+### Example
+
+The command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a solution called RevitAddIn
 where projects can be built on Azure and published on the Autodesk Store.
 
 # Solution template parameters
