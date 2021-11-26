@@ -96,18 +96,27 @@ public class Command : IExternalCommand
 Call without parameters.
 
 ```
-Command.EventHandler.Raise(elementId);
+public RelayCommand ViewModelCommand => new(_ =>
+{
+    Command.EventHandler.Raise();
+});
 ```
 
 For the variant with the overloaded **Raise** method.
 
 ```
-Command.EventHandler.Raise(elementId);
+public RelayCommand ViewModelCommand => new(_ =>
+{
+    Command.EventHandler.Raise(elementId);
+});
 ```
 
 For variant with public **properties**.
 
 ```
-Command.EventHandler.ElementId = elementId;
-Command.EventHandler.Raise();
+public RelayCommand ViewModelCommand => new(_ =>
+{
+    Command.EventHandler.ElementId = elementId;
+    Command.EventHandler.Raise();
+});
 ```
