@@ -78,6 +78,20 @@ where projects can be built on Azure and published on the Autodesk Store.
             <td>Command</td>
             <td>Registers plugin in .addin file as &lt;AddIn Type="Command"&gt;</td>
         </tr>
+        <tr>
+            <td rowspan="3">-W</td>
+            <td>None</td>
+            <td>The add-in will not use windows</td>
+            <td rowspan="3">Modal</td>
+        </tr>
+        <tr>
+            <td>Modal</td>
+            <td>The add-in will have a window that is blocking Revit.</td>
+        </tr>
+        <tr>
+            <td>Modeless</td>
+            <td>The add-in will have a window that does not block Revit.</td>
+        </tr>
     </tbody>
 </table>
 
