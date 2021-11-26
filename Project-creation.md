@@ -11,14 +11,15 @@ like `dotnet new revit-sln -h`.
 <img src="http://dl3.joxi.net/drive/2021/11/17/0037/1994/2467786/86/2a85dc000e.png"/>
 
 You will see the available commands available when creating a template. They are needed so that your project is not cluttered with all unnecessary files. Your new project will be
-configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The parameter value is not case sensitive. The parameter name is case sensitive, -p and -P are different.
-The default values are also indicated. If you do not write this parameter, the project will be created with this value.
+configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The parameter value is not case
+sensitive. The parameter name is case sensitive, -p and -P are different. The default values are also indicated. If you do not write this parameter, the project will be created
+with this value.
 
 Use the standard option `-n` to specify the project name.
+
 ### Example
 
-The command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a solution called RevitAddIn
-where projects can be built on Azure and published on the Autodesk Store.
+The command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a solution called RevitAddIn where projects can be built on Azure and published on the Autodesk Store.
 
 # Solution template parameters
 
@@ -72,6 +73,7 @@ Template name: **revit-addin**
     <thead>
         <tr>
             <th>Short name</th>
+            <th>Description</th>
             <th>Values</th>
             <th>Description</th>
             <th>Default value</th>
@@ -80,6 +82,7 @@ Template name: **revit-addin**
     <tbody>
         <tr>
             <td rowspan="2">-A</td>
+            <td rowspan="2">The type of add-in to be registered in the .addin manifest</td>
             <td>Application</td>
             <td>Registers plugin in .addin file as &lt;AddIn Type="Application"&gt;</td>
             <td rowspan="2">Application</td>
@@ -90,6 +93,7 @@ Template name: **revit-addin**
         </tr>
         <tr>
             <td rowspan="3">-W</td>
+            <td rowspan="3">The type of window to be used by the add-in</td>
             <td>None</td>
             <td>The add-in will not use windows</td>
             <td rowspan="3">Modal</td>

@@ -1,19 +1,20 @@
-﻿Modeless window - a window that does not block Revit and other programs.
-Use the `-W modeless` parameter to create a modeless add-in.
+﻿Modeless window - a window that does not block Revit and other programs. Use the `-W modeless` parameter to create a modeless add-in.
 
 Any changes to the model outside of the Revit context will throw an exception. Model changes must be called by the **Raise()** method of the **ExternalEvent** class.
 
 The templates provide simple and easily extensible calls to external events with support for parameters.
 
 ## Usage
+
 - Create a handler inherited from the **BaseEventHandler** class.
 - Override the **Execute** method and write your code in it that modifies the Revit model.
-- In the **IExternalCommand** or **IExternalApplication** class (for handlers used by multiple external commands), create a **static** instance of your new handler. 
+- In the **IExternalCommand** or **IExternalApplication** class (for handlers used by multiple external commands), create a **static** instance of your new handler.
 - Call `Command.EventHandler.Raise()` in your code, where:
-  - `Command` - command inherited from **IExternalCommand**
-  - `EventHandler` - event handler inherited from **BaseEventHandler**
+    - `Command` - command inherited from **IExternalCommand**
+    - `EventHandler` - event handler inherited from **BaseEventHandler**
 
 Optional:
+
 - Add properties or create an overloaded **Raise** method to support parameters in your handler.
 
 All the necessary files have already been added to the templates, so you can do the new handlers in the same way.
