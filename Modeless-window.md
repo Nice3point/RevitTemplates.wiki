@@ -97,7 +97,10 @@ Call without parameters.
 ```
 public RelayCommand ViewModelCommand => new(_ =>
 {
-    Command.EventHandler.Raise();
+    Task.Run(() =>
+    {
+        Command.EventHandler.Raise();
+    });
 });
 ```
 
@@ -106,7 +109,10 @@ For the variant with the overloaded **Raise** method.
 ```
 public RelayCommand ViewModelCommand => new(_ =>
 {
-    Command.EventHandler.Raise(elementId);
+    Task.Run(() =>
+    {
+        Command.EventHandler.Raise(elementId);
+    });
 });
 ```
 
@@ -115,7 +121,10 @@ For variant with public **properties**.
 ```
 public RelayCommand ViewModelCommand => new(_ =>
 {
-    Command.EventHandler.ElementId = elementId;
-    Command.EventHandler.Raise();
+    Task.Run(() =>
+    {
+        Command.EventHandler.ElementId = elementId;
+        Command.EventHandler.Raise();
+    });
 });
 ```
