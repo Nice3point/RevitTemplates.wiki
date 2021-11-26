@@ -11,19 +11,25 @@ like `dotnet new revit-sln -h`.
 <img src="http://dl3.joxi.net/drive/2021/11/17/0037/1994/2467786/86/2a85dc000e.png"/>
 
 You will see the available commands available when creating a template. They are needed so that your project is not cluttered with all unnecessary files. Your new project will be
-configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The text is not case sensitive.
+configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The parameter value is not case sensitive. The parameter name is case sensitive, -p and -P are different.
 The default values are also indicated. If you do not write this parameter, the project will be created with this value.
 
-Use the standard option `-n` to specify the project name. For example the command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a solution called RevitAddIn
+Use the standard option `-n` to specify the project name.
+### Example
+
+The command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a solution called RevitAddIn
 where projects can be built on Azure and published on the Autodesk Store.
 
 # Solution template parameters
 
+Template name: **revit-sln**
+
 <table>
     <thead>
         <tr>
-            <th>Short name</th>
-            <th>Values</th>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Value</th>
             <th>Description</th>
             <th>Default value</th>
         </tr>
@@ -31,8 +37,9 @@ where projects can be built on Azure and published on the Autodesk Store.
     <tbody>
         <tr>
             <td rowspan="3">-P</td>
+            <td rowspan="3">CI/CD pipeline</td>
             <td>None</td>
-            <td>The pipeline is not created. Build the package only on the local machine.</td>
+            <td>Without a pipeline. Build the package only on the local machine.</td>
             <td rowspan="3">GitHub</td>
         </tr>
         <tr>
@@ -45,8 +52,9 @@ where projects can be built on Azure and published on the Autodesk Store.
         </tr>
         <tr>
             <td rowspan="2">-B</td>
+            <td rowspan="2">Build a Bundle for Publishing to Autodesk Store</td>
             <td>true</td>
-            <td>Target for Nuke and solution configuration will be created. Required to create a bundle for publishing a package to the Autodesk Store.</td>
+            <td>Support enabled</td>
             <td rowspan="2">false</td>
         </tr>
         <tr>
@@ -57,6 +65,8 @@ where projects can be built on Azure and published on the Autodesk Store.
 </table>
 
 # AddIn template  parameters
+
+Template name: **revit-addin**
 
 <table>
     <thead>
@@ -101,7 +111,7 @@ If you used the command line to create, do not forget to connect the project to 
 
 # Important
 
-* If your project name is different from the solution name, change the **Projects** property in the **build/Build.Properties.cs** file
+* If your project name is different from the solution name, change the **Projects** property in the **Build/Build.Properties.cs** file
 * Before building the project, you need to edit the solution file. The **Build** project should not build. Make sure that the **Installer project** is built only in the **Installer
   configuration**. Below are examples of solution and projects configurations:
 
