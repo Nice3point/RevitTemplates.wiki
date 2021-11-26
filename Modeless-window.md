@@ -78,7 +78,7 @@ public class CommandEventHandler : BaseEventHandler
 
 ### Commands/Command.cs
 
-A static handler instance has been added to the class. You can add as many handlers as you need.
+A static handler instance has been added to the class. To call an external event, you need to refer to this field from your code. You can add as many handlers as you need.
 
 ```
 public class Command : IExternalCommand
@@ -86,7 +86,6 @@ public class Command : IExternalCommand
     public static readonly CommandEventHandler EventHandler = new();
     public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
     {
-        
     }
 }
 ```
