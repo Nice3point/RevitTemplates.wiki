@@ -65,6 +65,8 @@ Template name: **revit-sln**
     </tbody>
 </table>
 
+When creating a project with a pipeline, for Nuke to work on a local machine, upload the project to a remote repository.
+
 # AddIn template  parameters
 
 Template name: **revit-addin**
