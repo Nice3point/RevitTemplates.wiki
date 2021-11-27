@@ -21,6 +21,8 @@ Use the standard option `-n` to specify the project name.
 
 The command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a solution called RevitAddIn where projects can be built on Azure and published on the Autodesk Store.
 
+The command `dotnet new revit-sln -n RevitAddIn` will create a solution with default settings (table below).
+
 # Solution template parameters
 
 Template name: **revit-sln**
