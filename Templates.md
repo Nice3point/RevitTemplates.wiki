@@ -30,6 +30,6 @@ The template contains:
 - Customized ribbon.
 - Customized .csproj file.
 - Customized .addin manifest.
-- Basic UI with command support.
 - Support for modal and modeless windows.
+- Basic UI with support for styles, converters.
 - Extension methods for more convenient work with ribbon and transactions.
