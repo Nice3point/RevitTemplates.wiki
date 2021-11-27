@@ -1,19 +1,33 @@
 ﻿# Solution template
 
 The template contains:
-- **Installer** project.
-- **Nuke** build system.
-- Run configurations for **JetBrains Rider**.
-- Auxiliary files like **.gitignore**, **Readme.md**, which are usually created in each solution.
+- Nuke build system.
+- Run configurations for JetBrains Rider.
+- Auxiliary files like .gitignore, Readme.md, which are usually created in each solution.
+- Installer project.
 - Pipelines.
 
-A solution based on this template cannot currently be built using Visual Studio and Rider. These IDEs only allow you to create a project.
-Use the help from next [article](https://github.com/Nice3point/RevitTemplates/wiki/Project-creation) to create a solution.
+### Nuke
+
+Nuke is used to build a project for various configurations. In this case, for all specified Revit versions. It also allows you to automate other secondary processes, create an installer, post news on Twitter after build, order pizza, etc.
+
+You do not need to use Nuke to debug the project, it is only needed for the release.
+
+More details about Nuke [here](https://github.com/nuke-build/nuke).
+
+### Installer
+
+WixSharp was chosen as the installer, it is, like Nuke, based on a console application, this helps to make the creation of the installer automated and connect it to Nuke.
+
+More details about WixSharp [here](https://github.com/oleg-shilo/wixsharp).
 
 # AddIn template
 
-Project template with customized msbuild configurations. Contains files for a quick start of the project with basic architecture.
+The template contains:
 
-After creation, you can immediately debug, no additional configuration is required.
-
-A project based on this template can be created using the IDE without using the command line.
+- Customized ribbon.
+- Customized .csproj file.
+- Customized .addin manifest.
+- Basic UI with command support.
+- Support for modal and modeless windows.
+- Extension methods for more convenient work with ribbon and transactions.

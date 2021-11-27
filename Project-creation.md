@@ -117,12 +117,6 @@ If you used the command line to create, do not forget to connect the project to 
 
 <img src="http://dl4.joxi.net/drive/2021/11/17/0037/1994/2467786/86/3c957024f4.png"/>
 
-# Nuke
-
-Nuke is used to build a project for various configurations. In this case, for all specified Revit versions. It also allows you to automate other secondary processes, create an installer, post news on Twitter after build, order pizza, etc.
-
-You do not need to use Nuke to debug the project, it is only needed for the release.
-
 # Important
 
 * If your project name is different from the solution name, change the **Projects** property in the **Build/Build.Properties.cs** file
