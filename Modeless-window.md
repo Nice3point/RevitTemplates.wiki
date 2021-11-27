@@ -25,7 +25,7 @@ All the necessary files have already been added to the templates, so you can do 
 
 Implementing an external event without parameters.
 
-```
+```c#
 public class CommandEventHandler : BaseEventHandler
 {
     public override void Execute(UIApplication app)
@@ -40,7 +40,7 @@ public class CommandEventHandler : BaseEventHandler
 
 Implementing an external event using the **Raise** method overload.
 
-```
+```c#
 public class CommandEventHandler : BaseEventHandler
 {
     private ElementId _elementId;
@@ -62,7 +62,7 @@ public class CommandEventHandler : BaseEventHandler
 
 Implementation of an external event with the addition of public **properties**.
 
-```
+```c#
 public class CommandEventHandler : BaseEventHandler
 {
     public ElementId ElementId { get; set; }
@@ -80,7 +80,7 @@ public class CommandEventHandler : BaseEventHandler
 
 A static handler instance has been added to the class. To call an external event, you need to refer to this field from your code. You can add as many handlers as you need.
 
-```
+```c#
 public class Command : IExternalCommand
 {
     public static readonly CommandEventHandler EventHandler = new();
@@ -94,7 +94,7 @@ public class Command : IExternalCommand
 
 Call without parameters.
 
-```
+```c#
 public RelayCommand ViewModelCommand => new(_ =>
 {
     Task.Run(() =>
@@ -106,7 +106,7 @@ public RelayCommand ViewModelCommand => new(_ =>
 
 For the variant with the overloaded **Raise** method.
 
-```
+```c#
 public RelayCommand ViewModelCommand => new(_ =>
 {
     Task.Run(() =>
@@ -118,7 +118,7 @@ public RelayCommand ViewModelCommand => new(_ =>
 
 For variant with public **properties**.
 
-```
+```c#
 public RelayCommand ViewModelCommand => new(_ =>
 {
     Task.Run(() =>
