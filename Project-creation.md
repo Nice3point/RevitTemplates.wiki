@@ -113,15 +113,20 @@ Template name: **revit-addin**
     </tbody>
 </table>
 
+If your project name is different from the solution name, change the **Projects** property in the **Build/Build.Properties.cs** file.
+
 If you used the command line to create, do not forget to connect the project to your solution:
 
 <img src="http://dl4.joxi.net/drive/2021/11/17/0037/1994/2467786/86/3c957024f4.png"/>
 
-# Important
+# Recommendations
 
-* If your project name is different from the solution name, change the **Projects** property in the **Build/Build.Properties.cs** file
-* Before building the project, you need to edit the solution file. The **Build** project should not build. Make sure that the **Installer project** is built only in the **Installer
-  configuration**. Below are examples of solution and projects configurations:
+* You can speed up the build of the solution by disabling unnecessary configurations:
+  * Open the .sln file.
+  * Disable the build of the **Build** project in all configurations.
+  * Make sure that the **Installer** project is built only in the **Installer** configuration. 
+
+Below are examples of solution and projects configurations:
 
 | Section             | Example configurations               |
 | ------------------- | ------------------------------------ |

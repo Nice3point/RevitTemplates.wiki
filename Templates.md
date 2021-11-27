@@ -1,6 +1,7 @@
 ﻿# Solution template
 
 The template contains:
+
 - Nuke build system.
 - Run configurations for JetBrains Rider.
 - Auxiliary files like .gitignore, Readme.md, which are usually created in each solution.
@@ -9,7 +10,8 @@ The template contains:
 
 ### Nuke
 
-Nuke is used to build a project for various configurations. In this case, for all specified Revit versions. It also allows you to automate other secondary processes, create an installer, post news on Twitter after build, order pizza, etc.
+Nuke is used to build a project for various configurations. In this case, for all specified Revit versions. It also allows you to automate other secondary processes, create an
+installer, post news on Twitter after build, order pizza, etc.
 
 You do not need to use Nuke to debug the project, it is only needed for the release.
 
