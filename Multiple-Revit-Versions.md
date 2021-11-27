@@ -46,7 +46,7 @@ Directives use constants. To distinguish between Revit versions, we specified th
 
 To write code for the required Revit version, switch the solution configuration to match the condition, otherwise the compiler will mark the code as unused and your IDE's autocomplete will not work.
 
-### Example
+### Examples
 
 ```c#
 #if R20

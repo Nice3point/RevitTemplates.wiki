@@ -17,7 +17,7 @@ with this value.
 
 Use the standard option `-n` to specify the project name.
 
-### Example
+### Examples
 
 The command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a solution called RevitAddIn where projects can be built on Azure and published on the Autodesk Store.
 
