@@ -102,3 +102,20 @@ Establish the relationship between files and folders as you need.
 <Copy SourceFiles="@(FamilyItem)" DestinationFolder="$(FamiliesDir)"/>
 <Copy SourceFiles="@(LocalizationDe)" DestinationFolder="$(LocalizationDeDir)"/>
 ```
+
+----
+
+The output folder will look like:
+
+```text
+📂Root
+┣📂RevitAddIn
+┃ ┣📂de
+┃ ┃ ┗📜RevitAddIn.resources.dll
+┃ ┣📂Data
+┃ ┃ ┗📜congig.txt
+┃ ┣📂Families
+┃ ┃ ┗📜Family.rfa
+┃ ┗📜RevitAddIn.dll
+┗📜RevitAddIn.addin
+```
