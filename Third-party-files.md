@@ -28,7 +28,7 @@ in the **bin** folder.
     <AddinItem Include="$(TargetDir)Azure.Storage.Common.dll" />
     <AddinItem Include="$(TargetDir)Azure.Storage.Files.Shares.dll" />
     <LocalizationDe Include="$(TargetDir)de\$(AssemblyName).resources.dll" />
-    <DataItem Include="Resources\Data\congig.txt"/>
+    <DataItem Include="Resources\Data\config.txt"/>
     <FamilyItem Include="Resources\Families\Family.rfa"/>
 </ItemGroup>
 ```
@@ -111,7 +111,7 @@ Establish the relationship between files and folders as you need.
 ┃ ┣📂de
 ┃ ┃ ┗📜RevitAddIn.resources.dll
 ┃ ┣📂Data
-┃ ┃ ┗📜congig.txt
+┃ ┃ ┗📜config.txt
 ┃ ┣📂Families
 ┃ ┃ ┗📜Family.rfa
 ┃ ┣📜Azure.Core.dll
