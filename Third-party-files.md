@@ -114,10 +114,10 @@ Establish the relationship between files and folders as you need.
 ┃ ┃ ┗📜congig.txt
 ┃ ┣📂Families
 ┃ ┃ ┗📜Family.rfa
-┃ ┣📜RevitAddIn.dll
 ┃ ┣📜Azure.Core.dll
 ┃ ┣📜Azure.Data.Tables.dll
 ┃ ┣📜Azure.Storage.Common.dll
-┃ ┗📜Azure.Storage.Files.Shares.dll
+┃ ┣📜Azure.Storage.Files.Shares.dll
+┃ ┗📜RevitAddIn.dll
 ┗📜RevitAddIn.addin
 ```
