@@ -8,7 +8,7 @@ project file **AddinItem**.
 
 ```asxx
 <ItemGroup>
-    <RootItem Include="$(TargetDir)$(AssemblyName).addin" />
+    <RootItem Include="$(ProjectDir)*.addin" />
     <AddinItem Include="$(TargetDir)$(AssemblyName).dll" />
 </ItemGroup>
 ```
@@ -20,7 +20,7 @@ in the **bin** folder.
 
 ```asxx
 <ItemGroup>
-    <RootItem Include="$(TargetDir)$(AssemblyName).addin" />
+    <RootItem Include="$(ProjectDir)*.addin" />
     <AddinItem Include="$(TargetDir)$(AssemblyName).dll" />
     <!--Files to copy to Revit add-ins folder-->
     <AddinItem Include="$(TargetDir)Azure.Core.dll" />
@@ -38,7 +38,7 @@ be optimized to look like:
 
 ```asxx
 <ItemGroup>
-    <RootItem Include="$(TargetDir)$(AssemblyName).addin" />
+    <RootItem Include="$(ProjectDir)*.addin" />
     <AddinItem Include="$(TargetDir)$(AssemblyName).dll" />
     <!--Files to copy to Revit add-ins folder-->
     <AddinItem Include="$(TargetDir)Azure.*.dll" />
