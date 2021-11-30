@@ -105,8 +105,6 @@ Establish the relationship between files and folders as you need.
 
 ----
 
-The output folder will look like:
-
 ```text
 📂Root
 ┣📂RevitAddIn
@@ -116,6 +114,10 @@ The output folder will look like:
 ┃ ┃ ┗📜congig.txt
 ┃ ┣📂Families
 ┃ ┃ ┗📜Family.rfa
-┃ ┗📜RevitAddIn.dll
+┃ ┣📜RevitAddIn.dll
+┃ ┣📜Azure.Core.dll
+┃ ┣📜Azure.Data.Tables.dll
+┃ ┣📜Azure.Storage.Common.dll
+┃ ┗📜Azure.Storage.Files.Shares.dll
 ┗📜RevitAddIn.addin
 ```
