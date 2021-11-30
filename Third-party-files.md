@@ -103,7 +103,7 @@ Establish the relationship between files and folders as you need.
 <Copy SourceFiles="@(LocalizationDe)" DestinationFolder="$(LocalizationDeDir)"/>
 ```
 
-----
+## Result
 
 ```text
 📂Root
