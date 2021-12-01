@@ -27,9 +27,9 @@ in the **bin** folder.
     <AddinItem Include="$(TargetDir)Azure.Data.Tables.dll" />
     <AddinItem Include="$(TargetDir)Azure.Storage.Common.dll" />
     <AddinItem Include="$(TargetDir)Azure.Storage.Files.Shares.dll" />
-    <LocalizationDe Include="$(TargetDir)de\$(AssemblyName).resources.dll" />
     <DataItem Include="Resources\Data\config.txt"/>
     <FamilyItem Include="Resources\Families\Family.rfa"/>
+    <LocalizationDeItem Include="$(TargetDir)de\$(AssemblyName).resources.dll" />
 </ItemGroup>
 ```
 
@@ -42,9 +42,9 @@ be optimized to look like:
     <AddinItem Include="$(TargetDir)$(AssemblyName).dll" />
     <!--Files to copy to Revit add-ins folder-->
     <AddinItem Include="$(TargetDir)Azure.*.dll" />
-    <LocalizationDe Include="$(TargetDir)de\*" />
     <DataItem Include="Resources\Data\*"/>
     <FamilyItem Include="Resources\Families\*"/>
+    <LocalizationDeItem Include="$(TargetDir)de\*" />
 </ItemGroup>
 ```
 
@@ -100,7 +100,7 @@ Establish the relationship between files and folders as you need.
 <Copy SourceFiles="@(AddinItem)" DestinationFolder="$(AddinDir)" />
 <Copy SourceFiles="@(DataItem)" DestinationFolder="$(DataDir)" />
 <Copy SourceFiles="@(FamilyItem)" DestinationFolder="$(FamiliesDir)"/>
-<Copy SourceFiles="@(LocalizationDe)" DestinationFolder="$(LocalizationDeDir)"/>
+<Copy SourceFiles="@(LocalizationDeItem)" DestinationFolder="$(LocalizationDeDir)"/>
 ```
 
 ## Result
