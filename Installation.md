@@ -3,7 +3,7 @@ The templates are supplied as a Nuget package, the installation commands can be 
 
 Or use the universal one, which will install the latest version:
 
-```
+```console
   dotnet new -i Nice3point.Revit.Templates
 ```
 
@@ -18,7 +18,7 @@ Go to the website https://dotnet.microsoft.com/download, click the big blue butt
 
 To run the Nuke build system on your local machine, enter the following command:
 
-```
+```console
 dotnet tool install Nuke.GlobalTool --global
 ```
 

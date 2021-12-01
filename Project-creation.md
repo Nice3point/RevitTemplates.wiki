@@ -42,7 +42,7 @@ Template name: **revit-sln**
             <td rowspan="3">-P</td>
             <td rowspan="3">CI/CD pipeline</td>
             <td>None</td>
-            <td>Without a pipeline. Build the package only on the local machine.</td>
+            <td>Without a pipeline. Build the package only on the local machine</td>
             <td rowspan="3">GitHub</td>
         </tr>
         <tr>
@@ -55,7 +55,7 @@ Template name: **revit-sln**
         </tr>
         <tr>
             <td rowspan="2">-B</td>
-            <td rowspan="2">Build a Bundle for Publishing to Autodesk Store</td>
+            <td rowspan="2">Build a bundle for publishing to Autodesk Store</td>
             <td>true</td>
             <td>Support enabled</td>
             <td rowspan="2">false</td>
@@ -104,11 +104,11 @@ Template name: **revit-addin**
         </tr>
         <tr>
             <td>Modal</td>
-            <td>The add-in will have a window that is blocking Revit.</td>
+            <td>The add-in will have a window that is blocking Revit</td>
         </tr>
         <tr>
             <td>Modeless</td>
-            <td>The add-in will have a window that does not block Revit.</td>
+            <td>The add-in will have a window that does not block Revit</td>
         </tr>
     </tbody>
 </table>

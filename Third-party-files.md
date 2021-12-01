@@ -6,7 +6,7 @@ things. To add such files, you need to do three steps in the **.csproj** project
 All files that will be copied to the Revit Add-ins folder and also added to the installer must be tagged. Initially, the .addin file is assigned the Tag **RootItem**, for the main
 project file **AddinItem**.
 
-```asxx
+```xml
 <ItemGroup>
     <RootItem Include="$(ProjectDir)*.addin" />
     <AddinItem Include="$(TargetDir)$(AssemblyName).dll" />
@@ -18,7 +18,7 @@ in the **bin** folder.
 
 ### Example
 
-```asxx
+```xml
 <ItemGroup>
     <RootItem Include="$(ProjectDir)*.addin" />
     <AddinItem Include="$(TargetDir)$(AssemblyName).dll" />
@@ -36,7 +36,7 @@ in the **bin** folder.
 Remember to use [wildcards](https://docs.microsoft.com/en-us/visualstudio/msbuild/how-to-select-the-files-to-build) when adding libraries with similar names. The example above can
 be optimized to look like:
 
-```asxx
+```xml
 <ItemGroup>
     <RootItem Include="$(ProjectDir)*.addin" />
     <AddinItem Include="$(TargetDir)$(AssemblyName).dll" />
@@ -57,7 +57,7 @@ Initially, the structure of the output folders looks like this:
 - The .addin manifest is located at the root, it is necessary for Revit to detect it.
 - All other files are located in the folder that corresponds to the name of the project.
 
-```asxx
+```xml
 <PropertyGroup>
     <RootDir>bin\AddIn $(RevitVersion) $(Configuration)\</RootDir>
     <AddinDir>$(RootDir)$(AssemblyName)\</AddinDir>
@@ -70,7 +70,7 @@ To keep the Revit add-ins folder clean, specify subdirectories based on the **Ad
 
 ### Example
 
-```asxx
+```xml
 <PropertyGroup>
     <RootDir>bin\AddIn $(RevitVersion) $(Configuration)\</RootDir>
     <AddinDir>$(RootDir)$(AssemblyName)\</AddinDir>
@@ -86,7 +86,7 @@ After we have marked all files and output folders, we need to add a task for Msb
 
 Reminder: syntax for calling item **@(ItemTag)**, property **$(PropertyTag)**.
 
-```asxx
+```xml
 <Copy SourceFiles="@(RootItem)" DestinationFolder="$(RootDir)" />
 <Copy SourceFiles="@(AddinItem)" DestinationFolder="$(AddinDir)" />
 ```
@@ -95,7 +95,7 @@ Establish the relationship between files and folders as you need.
 
 ### Example
 
-```asxx
+```xml
 <Copy SourceFiles="@(RootItem)" DestinationFolder="$(RootDir)" />
 <Copy SourceFiles="@(AddinItem)" DestinationFolder="$(AddinDir)" />
 <Copy SourceFiles="@(DataItem)" DestinationFolder="$(DataDir)" />

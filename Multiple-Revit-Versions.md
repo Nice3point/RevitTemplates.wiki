@@ -8,7 +8,7 @@ Note: edit the .csproj file only manually. Don't use project properties in your 
 
 #### Project configurations
 
-```asxx
+```xml
 <PropertyGroup>
     <Configurations>Debug R19;Debug R20;Debug R21;etc</Configurations>
 </PropertyGroup>
@@ -19,7 +19,7 @@ The configuration of the project must be matched to the configuration of the sol
 
 #### Properties
 
-```asxx
+```xml
 <PropertyGroup Condition="$(Configuration.Contains('R19'))">
     <RevitVersion>2019</RevitVersion>
     <DefineConstants>$(DefineConstants);R19</DefineConstants>
@@ -32,14 +32,14 @@ Copy the second block and update the values.
 
 If there are a lot of configurations in the project and you are not comfortable using horizontal scrolling, do something like this:
 
-```asxx
+```xml
 <Configurations>Debug R19;Debug R20;Debug R21;Debug R22</Configurations>
 <Configurations>$(Configurations);Release R19;Release R20;Release R21;Release R22</Configurations>
 ```
 
 Nuget package [Revit_API_x64](https://www.nuget.org/packages/Revit_API_x64) is used to connect dependencies to Revit libraries.
 
-```asxx
+```xml
 <ItemGroup>
     <PackageReference Include="Revit_API_x64" Version="$(RevitVersion).*"/>
 </ItemGroup>
