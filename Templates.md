@@ -6,7 +6,7 @@ The template contains:
 - Run configurations for JetBrains Rider.
 - Auxiliary files like .gitignore, Readme.md, which are usually created in each solution.
 - Installer project.
-- Pipelines.
+- CI\CD support.
 
 ### Nuke
 
@@ -30,6 +30,6 @@ The template contains:
 - Customized ribbon.
 - Customized .csproj file.
 - Customized .addin manifest.
-- Support for modal and modeless windows.
-- Basic UI with support for styles, converters.
+- Modal and modeless windows support.
+- Basic UI with styles support, converters.
 - Extension methods for more convenient work with ribbon and transactions.

@@ -1,5 +1,18 @@
-The template already contains ready-made files for GitAction and AzureDevops, you only need to upload the project to the remote repository
+The entire process of building a project under different configurations is available in the cloud, you no longer need to manually do routine operations to provide the product to
+your users. The templates have customized workflows for some popular pipelines.
 
-# **To explore, watch the video at the link below:**
+##GitHub Actions
 
-[![Continuous Integration](http://dl4.joxi.net/drive/2021/09/25/0037/1994/2467786/86/a6ccba536d.png)](https://www.youtube.com/watch?v=EdTIr3r2c88&list=PLERc90e9mgiXwgwDbozGl3Z0k99OBL3KQ)
+Included:
+- Build
+- Creating an installer
+- Publishing a release to GitHub with
+- Attaching files to a release
+- Changelog support
+
+##Azure DevOps
+
+Included:
+- Build
+- Creating an installer
+- Artifact generation

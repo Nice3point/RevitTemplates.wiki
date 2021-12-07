@@ -1,5 +1,5 @@
-Projects can be created both in the IDE and using the command line. But there is a limitation. Some IDEs do not support options when creating a project, and they will be created
-with default settings. Therefore, using the command line is preferred. It's simple, believe me.
+Projects can be created in the IDE and using the command line. Some IDEs, such as Rider, do not support custom options when creating a project, and they will be created with
+default settings. Thus, using the command line is preferred. It's simple, believe me.
 
 To view installed templates, enter the command: `dotnet new revit -l`
 
@@ -11,9 +11,9 @@ like `dotnet new revit-sln -h`.
 <img src="http://dl3.joxi.net/drive/2021/11/17/0037/1994/2467786/86/2a85dc000e.png"/>
 
 You will see the available commands available when creating a template. They are needed so that your project is not cluttered with all unnecessary files. Your new project will be
-configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The parameter value is not case
-sensitive. The parameter name is case sensitive, -p and -P are different. The default values are also indicated. If you do not write this parameter, the project will be created
-with this value.
+configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The parameter value is not
+case-sensitive. The parameter name is case-sensitive, -p and -P are different. The default values are also indicated. If you do not write this parameter, the project will be
+created with this value.
 
 Use the standard option `-n` to specify the project name.
 
@@ -69,6 +69,8 @@ Template name: **revit-sln**
 
 When creating a project with a pipeline, for Nuke to work on a local machine, upload the project to a remote repository.
 
+When creating a solution in the IDE, be sure to check the box **"Put solution and project in same directory"**.
+
 # AddIn template  parameters
 
 Template name: **revit-addin**
@@ -122,9 +124,9 @@ If you used the command line to create, do not forget to connect the project to 
 # Recommendations
 
 * You can speed up the build of the solution by disabling unnecessary configurations:
-  * Open the .sln file.
-  * Disable the build of the **Build** project in all configurations.
-  * Make sure that the **Installer** project is built only in the **Installer** configuration.
+    * Open the .sln file.
+    * Disable the build of the **Build** project in all configurations.
+    * Make sure that the **Installer** project is built only in the **Installer** configuration.
 
 Below are examples of solution and projects configurations:
 
