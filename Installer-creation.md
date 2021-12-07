@@ -45,10 +45,9 @@ written [here](https://github.com/Nice3point/RevitTemplates/wiki/Project-creatio
 
 ### Example
 
-#### AddIn project
+**AddIn project**
 
 ```xml
-
 <PropertyGroup>
     <Configurations>Debug R21;Debug R22</Configurations>
     <Configurations>$(Configurations);Release R21;Release R22</Configurations>
@@ -57,26 +56,21 @@ written [here](https://github.com/Nice3point/RevitTemplates/wiki/Project-creatio
     <Configurations>$(Configurations);Release R21 Community;Release R22 Community</Configurations>
 </PropertyGroup>
 <PropertyGroup Condition="$(Configuration.Contains('Store'))">
-<DefineConstants>$(DefineConstants);STORE</DefineConstants>
+    <DefineConstants>$(DefineConstants);STORE</DefineConstants>
 </PropertyGroup>
 <PropertyGroup Condition="$(Configuration.Contains('Obfuscated'))">
-<DefineConstants>$(DefineConstants);OBFUSCATED</DefineConstants>
+    <DefineConstants>$(DefineConstants);OBFUSCATED</DefineConstants>
 </PropertyGroup>
 <PropertyGroup Condition="$(Configuration.Contains('Community'))">
-<DefineConstants>$(DefineConstants);COMMUNITY</DefineConstants>
+    <DefineConstants>$(DefineConstants);COMMUNITY</DefineConstants>
 </PropertyGroup>
 ```
 
-#### Installer project
+**Installer project**
 
 ```xml
-
 <PropertyGroup>
-    <Configurations>Debug R21;Debug R22</Configurations>
-    <Configurations>$(Configurations);Release R21;Release R22</Configurations>
-    <Configurations>$(Configurations);Release R21 Store;Release R22 Store</Configurations>
-    <Configurations>$(Configurations);Release R21 Obfuscated;Release R22 Obfuscated</Configurations>
-    <Configurations>$(Configurations);Release R21 Community;Release R22 Community</Configurations>
+    <Configurations>Release;Release Store;Release Obfuscated;Release Community</Configurations>
 </PropertyGroup>
 ```
 
@@ -90,7 +84,7 @@ to [Revit versioning](https://github.com/Nice3point/RevitTemplates/wiki/Multiple
 
 ### Example
 
-#### AddIn project
+**AddIn project**
 
 ```c#
 #if STORE
@@ -106,7 +100,7 @@ to [Revit versioning](https://github.com/Nice3point/RevitTemplates/wiki/Multiple
 #endif
 ```
 
-#### Installer project
+**Installer project**
 
 ```c#
     var outFileNameBuilder = new StringBuilder().Append(OutputName).Append("-").Append(Version);
