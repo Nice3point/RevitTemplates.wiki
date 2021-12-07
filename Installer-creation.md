@@ -57,13 +57,13 @@ written [here](https://github.com/Nice3point/RevitTemplates/wiki/Project-creatio
     <Configurations>$(Configurations);Release R21 Community;Release R22 Community</Configurations>
 </PropertyGroup>
 <PropertyGroup Condition="$(Configuration.Contains('Store'))">
-    <DefineConstants>$(DefineConstants);STORE</DefineConstants>
+<DefineConstants>$(DefineConstants);STORE</DefineConstants>
 </PropertyGroup>
 <PropertyGroup Condition="$(Configuration.Contains('Obfuscated'))">
-    <DefineConstants>$(DefineConstants);OBFUSCATED</DefineConstants>
+<DefineConstants>$(DefineConstants);OBFUSCATED</DefineConstants>
 </PropertyGroup>
 <PropertyGroup Condition="$(Configuration.Contains('Community'))">
-    <DefineConstants>$(DefineConstants);COMMUNITY</DefineConstants>
+<DefineConstants>$(DefineConstants);COMMUNITY</DefineConstants>
 </PropertyGroup>
 ```
 
@@ -80,7 +80,8 @@ written [here](https://github.com/Nice3point/RevitTemplates/wiki/Project-creatio
 </PropertyGroup>
 ```
 
-It is not necessary to add constants for this project, the SDK will automatically generate a constant with the name of the configuration.
+It is not necessary to add constants for this project, the SDK will automatically generate a constant with the name of the configuration. We don't need to manage revit versions
+here.
 
 ## Code
 
