@@ -107,17 +107,17 @@ Establish the relationship between files and folders as you need.
 
 ```text
 📂Root
-┣📂RevitAddIn
-┃ ┣📂de
-┃ ┃ ┗📜RevitAddIn.resources.dll
-┃ ┣📂Data
-┃ ┃ ┗📜config.txt
-┃ ┣📂Families
-┃ ┃ ┗📜Family.rfa
-┃ ┣📜Azure.Core.dll
-┃ ┣📜Azure.Data.Tables.dll
-┃ ┣📜Azure.Storage.Common.dll
-┃ ┣📜Azure.Storage.Files.Shares.dll
-┃ ┗📜RevitAddIn.dll
-┗📜RevitAddIn.addin
+ ┣📜RevitAddIn.addin
+ ┗📂RevitAddIn
+   ┣📂de
+   ┃ ┗📜RevitAddIn.resources.dll
+   ┣📂Data
+   ┃ ┗📜config.txt
+   ┣📂Families
+   ┃ ┗📜Family.rfa
+   ┣📜Azure.Core.dll
+   ┣📜Azure.Data.Tables.dll
+   ┣📜Azure.Storage.Common.dll
+   ┣📜Azure.Storage.Files.Shares.dll
+   ┗📜RevitAddIn.dll
 ```
