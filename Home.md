@@ -11,5 +11,5 @@
 * [Modeless window](https://github.com/Nice3point/RevitTemplates/wiki/Modeless-window)
 * [Modular solution](https://github.com/Nice3point/RevitTemplates/wiki/Build-a-modular-solution)
 * [Continuous Integration](https://github.com/Nice3point/RevitTemplates/wiki/Continuous-Integration)
-* [Multiple Installer Versions](https://github.com/Nice3point/RevitTemplates/wiki/Installer-creation)
+* [Multiple Installer Versions](https://github.com/Nice3point/RevitTemplates/wiki/Multiple-Installer-Versions)
 * [Autodesk Store bundle](https://github.com/Nice3point/RevitTemplates/wiki/Autodesk-store-bundle-creation)
