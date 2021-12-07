@@ -101,7 +101,7 @@ to [Revit versioning](https://github.com/Nice3point/RevitTemplates/wiki/Multiple
 #elif OBFUSCATED
     var config = "C:\Obfuscator\config.xml";
 #elif COMMUNITY
-    var communotyToken = "uas34SAdfkqwmdn43WSJdsfj";
+    var communityToken = "uas34SAdfkqwmdn43WSJdsfj";
 #endif
 ```
 
