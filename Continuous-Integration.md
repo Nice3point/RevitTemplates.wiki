@@ -9,7 +9,7 @@ Included:
 
 - Build
 - Creating an installer
-- Publishing a release to GitHub with
+- Publishing a release to GitHub
 - Attaching files to a release
 - Changelog support
 
