@@ -1,12 +1,57 @@
-# **To explore, watch the video at the link below:**
+To publish your application to the Autodesk Store, you need to prepare a bundle according to a certain standard. The template will create it for you, and pack it into a Zip
+archive, you just have to upload it on the site.
 
-[![Autodesk store bundle creation](http://dl4.joxi.net/drive/2021/09/25/0037/1994/2467786/86/14a980fd30.png)](https://www.youtube.com/watch?v=CkN0WExEDNY&list=PLERc90e9mgiXwgwDbozGl3Z0k99OBL3KQ)
+To create a bundle-enabled add-in, use the `-B true` parameter when creating a solution.
 
-# Description
+## Usage
 
-You only need to create additional **Store** configuration if your code will differ from the main release, for example, you want to verify the authenticity of a license. Otherwise,
-clear the **BundleConfiguration** constant in the **Build/Build.Properties.cs** file.
+- Create a solution with bundle support
+- Create a new project
+- Add project configurations
+- Match solution configurations and project configurations
+- Run Nuke
 
-The configuration suffixes of the Installer project and the Main project must match for the build system to determine a match. That is, for the **Release R22 Store** project
-configuration in the .csproj file, a **Release Store** configuration must be created in the .csproj file of the Installer project, where **Store** is a common suffix that is
-specified in the **Build/Build.Properties.cs** file in the **BundleConfiguration** constant.
+## Project setup
+
+Open the .csproj file and add new configurations with the Store suffix.
+
+```xml
+<PropertyGroup>
+    <Configurations>Debug R21;Debug R22</Configurations>
+    <Configurations>$(Configurations);Release R21;Release R22</Configurations>
+    <Configurations>$(Configurations);Release R21 Store;Release R22 Store</Configurations>
+</PropertyGroup>
+```
+
+Add constants if you need to check a license or something else in your code.
+
+```xml
+<PropertyGroup Condition="$(Configuration.Contains('Store'))">
+    <DefineConstants>$(DefineConstants);STORE</DefineConstants>
+</PropertyGroup>
+```
+
+Match solution configurations and project configurations.
+
+![](http://joxi.ru/MAjNXaMC1b33xA.png)
+
+## Description
+
+By default, Nuke will only create a bundle for **Store**-suffixed configurations, to change this behavior, change the **BundleConfiguration** property in the
+**Build/Build.Properties.cs** file. If you do not need to change the code for publishing to the Autodesk Store, leave this field blank and do not add additional configurations.
+
+## Result
+
+```text
+📂output
+ ┗📜RevitAddIn.bundle.zip
+   ┗📂Contents
+     ┣📂2020
+     ┃ ┣📜RevitAddIn.addin
+     ┃ ┗📂RevitAddIn
+     ┃   ┗📜RevitAddIn.dll    
+     ┗📂2021
+       ┣📜RevitAddIn.addin
+       ┗📂RevitAddIn
+         ┗📜RevitAddIn.dll
+```
