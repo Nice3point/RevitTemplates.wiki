@@ -8,6 +8,8 @@ Note: edit the .csproj file only manually. Don't use project properties in your 
 
 #### Project configurations
 
+Configurations create conditions for building for a specific version.
+
 ```xml
 <PropertyGroup>
     <Configurations>Debug R19;Debug R20;Debug R21;etc</Configurations>
@@ -15,9 +17,12 @@ Note: edit the .csproj file only manually. Don't use project properties in your 
 ```
 
 The configuration of the project must be matched to the configuration of the solution.
+
 ![Image](https://user-images.githubusercontent.com/20504884/143718978-f4fc6fd8-a2c8-4a22-bc0f-49d0d542420f.png)
 
 #### Properties
+
+Properties create conditions for automatically connecting the correct version of the Revit API, and compiling the project with supported methods and properties specific to that version.
 
 ```xml
 <PropertyGroup Condition="$(Configuration.Contains('R19'))">
@@ -30,7 +35,7 @@ The configuration of the project must be matched to the configuration of the sol
 Accordingly, to add new configurations when a new version of Revit is released or deleting old ones, you need to update these blocks. Add new configurations in the first block.
 Copy the second block and update the values.
 
-If there are a lot of configurations in the project and you are not comfortable using horizontal scrolling, do something like this:
+If there are a lot of configurations in the project, and you are not comfortable using horizontal scrolling, do something like this:
 
 ```xml
 <Configurations>Debug R19;Debug R20;Debug R21;Debug R22</Configurations>
