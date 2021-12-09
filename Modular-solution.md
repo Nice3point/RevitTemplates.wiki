@@ -1,4 +1,5 @@
-For large solutions, you have to divide your code into several projects. The idea is for one project to be responsible for adding buttons to the ribbon, while others will only contain external commands.
+For large solutions, you have to divide your code into several projects. The idea is for one project to be responsible for adding buttons to the ribbon, while others will only
+contain external commands.
 
 The templates provide a build of several projects in Nuke.
 
@@ -8,8 +9,10 @@ A project with an external command must not contain any code associated with the
 
 - Create a new project and delete **Application.cs** file and manifest **.addin** from there.
 - Open the .csproj file and remove the line `<RootItem Include="$(ProjectDir)*.addin"/>`. The .addin file should not be present in this project.
-- To keep all your projects in one folder, change the line `<AddinDir>$(RootDir)$(AssemblyName)\</AddinDir>` to `<AddinDir>$(RootDir)$(SolutionName)\</AddinDir>`. We will refer to the name of the solution, because it is common for all projects.
-- Add [tags](https://github.com/Nice3point/RevitTemplates/wiki/Third-party-files) to libraries and files that will be used only in this project. Adding shared libraries can cause duplication conflicts when creating an installer.
+- To keep all your projects in one folder, change the line `<AddinDir>$(RootDir)$(AssemblyName)\</AddinDir>` to `<AddinDir>$(RootDir)$(SolutionName)\</AddinDir>`. We will refer to
+  the name of the solution, because it is common for all projects.
+- Add [tags](https://github.com/Nice3point/RevitTemplates/wiki/Third-party-files) to libraries and files that will be used only in this project. Adding shared libraries can cause
+  duplication conflicts when creating an installer.
 
 You can also move common business logic and UI into separate libraries that will be used by multiple projects.
 
@@ -88,7 +91,8 @@ button2.SetLargeImage(RibbonLargeImageUri);
 
 ## Build project
 
-To have Nuke include the files in the installer, open the **Build/Build.Properties.cs** file. In the Projects field, list the name of all projects that contain files for Revit (projects based on the **revit-addin** template).
+To have Nuke include the files in the installer, open the **Build/Build.Properties.cs** file. In the Projects field, list the name of all projects that contain files for Revit (
+projects based on the **revit-addin** template).
 
 ### Example
 
@@ -107,7 +111,8 @@ partial class Build
 }
 ```
 
-You can also watch a [video](https://www.youtube.com/watch?v=IJC8WBLe0Nw&list=PLERc90e9mgiXwgwDbozGl3Z0k99OBL3KQ) with the process of creating such a solution. Some things from the video may not be relevant for the current version of the templates.
+You can also watch a [video](https://www.youtube.com/watch?v=IJC8WBLe0Nw&list=PLERc90e9mgiXwgwDbozGl3Z0k99OBL3KQ) with the process of creating such a solution. Some things from the
+video may not be relevant for the current version of the templates.
 
 ## Result
 

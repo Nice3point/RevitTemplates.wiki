@@ -18,7 +18,7 @@ Configurations create conditions for building for a specific version.
 
 The configuration of the project must be matched to the configuration of the solution.
 
-![Image](https://user-images.githubusercontent.com/20504884/143718978-f4fc6fd8-a2c8-4a22-bc0f-49d0d542420f.png)
+![](https://user-images.githubusercontent.com/20504884/143718978-f4fc6fd8-a2c8-4a22-bc0f-49d0d542420f.png)
 
 #### Properties
 
