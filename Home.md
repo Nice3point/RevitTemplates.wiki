@@ -9,7 +9,7 @@
 
 * [Third-party files](https://github.com/Nice3point/RevitTemplates/wiki/Third-party-files)
 * [Modeless window](https://github.com/Nice3point/RevitTemplates/wiki/Modeless-window)
-* [Modular solution](https://github.com/Nice3point/RevitTemplates/wiki/Build-a-modular-solution)
+* [Modular solution](https://github.com/Nice3point/RevitTemplates/wiki/Modular-solution)
 * [Continuous Integration](https://github.com/Nice3point/RevitTemplates/wiki/Continuous-Integration)
 * [Multiple Installer Versions](https://github.com/Nice3point/RevitTemplates/wiki/Multiple-Installer-Versions)
 * [Autodesk Store bundle](https://github.com/Nice3point/RevitTemplates/wiki/Autodesk-Store-bundle)

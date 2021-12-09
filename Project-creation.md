@@ -1,14 +1,18 @@
 Projects can be created in the IDE and using the command line. Some IDEs, such as Rider, do not support custom options when creating a project, and they will be created with
-default settings. Thus, using the command line is preferred. It's simple, believe me.
+default settings. Thus, using the command line is preferred.
+
+In Visual Studio 2022, options support has been added, so if you are using it, you can skip this section. All available settings will be displayed when creating a new project.
+
+----
 
 To view installed templates, enter the command: `dotnet new revit -l`
 
-<img src="http://dl4.joxi.net/drive/2021/11/17/0037/1994/2467786/86/c6808c0a7b.png"/>
+![](http://dl4.joxi.net/drive/2021/11/17/0037/1994/2467786/86/c6808c0a7b.png)
 
 The second column contains the name by which the template can be created. You can add `-h` to the command to view information about the template. To make it look
 like `dotnet new revit-sln -h`.
 
-<img src="http://dl3.joxi.net/drive/2021/11/17/0037/1994/2467786/86/2a85dc000e.png"/>
+![](http://dl3.joxi.net/drive/2021/11/17/0037/1994/2467786/86/2a85dc000e.png)
 
 You will see the available commands available when creating a template. They are needed so that your project is not cluttered with all unnecessary files. Your new project will be
 configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The parameter value is not
@@ -119,7 +123,7 @@ If your project name is different from the solution name, change the **Projects*
 
 If you used the command line to create, do not forget to connect the project to your solution:
 
-<img src="http://dl4.joxi.net/drive/2021/11/17/0037/1994/2467786/86/3c957024f4.png"/>
+![](http://dl4.joxi.net/drive/2021/11/17/0037/1994/2467786/86/3c957024f4.png)
 
 # Recommendations
 
@@ -130,8 +134,8 @@ If you used the command line to create, do not forget to connect the project to 
 
 Below are examples of solution and projects configurations:
 
-| Section             | Example configurations               |
-| ------------------- | ------------------------------------ |
-| Solution            | ![](https://i.imgur.com/LnnjYYu.png) |
-| Installer project   | ![](https://i.imgur.com/uW9Wxjp.png) ![](https://i.imgur.com/OhVDh6m.png) |
-| Main project        | ![](https://i.imgur.com/XpxVFcB.png) ![](https://i.imgur.com/53auQ0K.png) ![](https://i.imgur.com/TuVKQrZ.png)|
+| Section           | Example configurations                                                                                         |
+|-------------------|----------------------------------------------------------------------------------------------------------------|
+| Solution          | ![](https://i.imgur.com/LnnjYYu.png)                                                                           |
+| Installer project | ![](https://i.imgur.com/uW9Wxjp.png) ![](https://i.imgur.com/OhVDh6m.png)                                      |
+| Main project      | ![](https://i.imgur.com/XpxVFcB.png) ![](https://i.imgur.com/53auQ0K.png) ![](https://i.imgur.com/TuVKQrZ.png) |
