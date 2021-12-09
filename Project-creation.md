@@ -1,7 +1,7 @@
 Projects can be created in the IDE and using the command line. Some IDEs, such as Rider, do not support custom options when creating a project, and they will be created with
 default settings. Thus, using the command line is preferred.
 
-In Visual Studio 2022, options support has been added, so if you are using it, you can skip this section. All available settings will be displayed when creating a new project.
+In Visual Studio 2022, options support has been added, so if you are using it, you can read this section for information only. All available settings will be displayed when creating a new project.
 
 ----
 
