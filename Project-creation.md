@@ -138,8 +138,8 @@ If you used the command line to create, do not forget to connect the project to 
 
 # Recommendations
 
-* You can speed up the build of the solution by disabling unnecessary configurations:
-    * Open the .sln file.
+* You can speed up the build of the solution by disabling build of unnecessary projects:
+    * Open Solution Properties.
     * Disable the build of the **Build** project in all configurations.
     * Make sure that the **Installer** project is built only in the **Installer** configuration.
 
