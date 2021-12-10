@@ -1,5 +1,5 @@
-In the templates for Release configurations, the creation of an installer has been added. There are times when it is necessary to create several unique installers, one with a
-license check, another with obfuscation, the third with the cut-out functionality and an installer without modifications. It's quite easy to do it.
+There are times when it is necessary to create several unique installers, one with a
+license check, another with obfuscation, the third with the cut-out functionality and installer with unmodified project. It's quite easy to do it.
 
 ## Solution configurations
 
