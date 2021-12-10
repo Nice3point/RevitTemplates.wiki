@@ -58,8 +58,19 @@ Template name: **revit-sln**
             <td>GitHub Actions pipeline</td>
         </tr>
         <tr>
+            <td rowspan="2">-I</td>
+            <td rowspan="2">Creates a project installer</td>
+            <td>true</td>
+            <td>Support enabled</td>
+            <td rowspan="2">true</td>
+        </tr>
+        <tr>
+            <td>false</td>
+            <td>Support disabled</td>
+        </tr>
+        <tr>
             <td rowspan="2">-B</td>
-            <td rowspan="2">Build a bundle for publishing to Autodesk Store</td>
+            <td rowspan="2">Packs project files into a bundle. Used for uploading to Autodesk Store</td>
             <td>true</td>
             <td>Support enabled</td>
             <td rowspan="2">false</td>

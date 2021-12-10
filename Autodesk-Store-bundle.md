@@ -3,21 +3,33 @@ archive, you just have to upload it on the site.
 
 To create a bundle-enabled add-in, use the `-B true` parameter when creating a solution.
 
-## Usage
+By default, a bundle is created for the Release configuration. No other action is required from you.
 
-- Create a solution with bundle support
-- Create a new project
+If you want to override this behavior, for example add a license check and move it into a separate configuration, follow the instructions below.
+
+- Add solution configurations
 - Add project configurations
 - Match solution configurations and project configurations
+- Update Nuke config
 - Run Nuke
 
 ## Project setup
+
+Open the .sln file and add new configurations with the Store suffix.
+
+```text
+GlobalSection(SolutionConfigurationPlatforms) = preSolution
+    Release R21|Any CPU = Release R21|Any CPU
+    Release R22|Any CPU = Release R22|Any CPU
+    Release R21 Store|Any CPU = Release R21 Store|Any CPU
+    Release R22 Store|Any CPU = Release R22 Store|Any CPU
+EndGlobalSection
+```
 
 Open the .csproj file and add new configurations with the Store suffix.
 
 ```xml
 <PropertyGroup>
-    <Configurations>Debug R21;Debug R22</Configurations>
     <Configurations>$(Configurations);Release R21;Release R22</Configurations>
     <Configurations>$(Configurations);Release R21 Store;Release R22 Store</Configurations>
 </PropertyGroup>
@@ -35,10 +47,18 @@ Match solution configurations and project configurations.
 
 ![](http://joxi.ru/MAjNXaMC1b33xA.png)
 
-## Description
+More details about the configurations [here](https://github.com/Nice3point/RevitTemplates/wiki/Multiple-Installer-Versions).
 
-By default, Nuke will only create a bundle for **Store**-suffixed configurations, to change this behavior, change the **BundleConfiguration** property in the
-**Build/Build.Properties.cs** file. If you do not need to change the code for publishing to the Autodesk Store, leave this field blank and do not add additional configurations.
+## Nuke setup
+
+- Open **Build/Build.Properties.cs** file.
+- Update **BundleConfiguration** field. Specify here the suffix of the configuration for which the bundle will be built.
+
+For example, for the **Release R20 Store**, **Release R21 Store** configuration group, you must specify:
+
+```c#
+public const string BundleConfiguration = "Store";
+```
 
 ## Result
 
