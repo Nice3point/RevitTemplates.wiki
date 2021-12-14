@@ -103,16 +103,14 @@ to [Revit versioning](https://github.com/Nice3point/RevitTemplates/wiki/Multiple
 **Installer project**
 
 ```c#
-    var outFileNameBuilder = new StringBuilder().Append(OutputName).Append("-").Append(Version);
-    //Additional suffixes for unique configurations add here
+    var fileName = new StringBuilder().Append(OutputName).Append("-").Append(Version);
 #if RELEASE_STORE
-    outFileNameBuilder.Append("-Store");
+    fileName.Append("-Store");
 #elif RELEASE_OBFUSCATED
-    outFileNameBuilder.Append("-Obfuscated");
+    fileName.Append("-Obfuscated");
 #elif RELEASE_COMMUNITY
-    outFileNameBuilder.Append("-Community");
+    fileName.Append("-Community");
 #endif
-    var outFileName = outFileNameBuilder.ToString();
 ```
 
 It is important for the installer to generate a new name for each configuration, otherwise the files will be overwritten on creation.
