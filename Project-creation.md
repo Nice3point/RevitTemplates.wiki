@@ -142,15 +142,15 @@ If you used the command line to create, do not forget to connect the project to 
 
 # Recommendations
 
-* You can speed up the build of the solution by disabling build of unnecessary projects:
-    * Open Solution Properties.
-    * Disable the build of the **Build** project in all configurations.
-    * Make sure that the **Installer** project is built only in the **Installer** configuration.
+You can speed up the build of the solution by disabling build of unnecessary projects:
+* Open Solution Properties.
+* Disable the build of the **Build** project in all solution configurations.
+* Make sure that the **Installer** project is built only in the **Installer** solution configuration.
 
 Below are examples of solution and projects configurations:
 
-| Section           | Example configurations                                                                                         |
-|-------------------|----------------------------------------------------------------------------------------------------------------|
-| Solution          | ![](https://i.imgur.com/LnnjYYu.png)                                                                           |
-| Installer project | ![](https://i.imgur.com/uW9Wxjp.png) ![](https://i.imgur.com/OhVDh6m.png)                                      |
-| Main project      | ![](https://i.imgur.com/XpxVFcB.png) ![](https://i.imgur.com/53auQ0K.png) ![](https://i.imgur.com/TuVKQrZ.png) |
+| Section           | Example configurations                                                                                                                                      |
+|-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Solution          | ![](http://dl3.joxi.net/drive/2021/12/21/0037/1994/2467786/86/b1ceaa2bfd.png)                                                                               |
+| Installer project | ![](http://dl4.joxi.net/drive/2021/12/21/0037/1994/2467786/86/42fc96d284.png)                                                                               |
+| Main project      | ![](http://dl3.joxi.net/drive/2021/12/21/0037/1994/2467786/86/a767874a0b.png) ![](http://dl3.joxi.net/drive/2021/12/21/0037/1994/2467786/86/990e24a7ed.png) |
