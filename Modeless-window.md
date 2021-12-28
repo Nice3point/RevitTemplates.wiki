@@ -1,4 +1,4 @@
-﻿Modeless window — a window that does not block Revit and other programs. Use the `-W modeless` parameter to create a modeless add-in.
+﻿Modeless window — a window that does not block Revit and other programs.
 
 Any changes to the model outside of the Revit context will throw an exception. Model changes must be called by the **Raise()** method of the **ExternalEvent** class.
 

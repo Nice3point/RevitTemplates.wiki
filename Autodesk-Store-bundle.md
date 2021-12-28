@@ -1,8 +1,6 @@
 To publish your application to the Autodesk Store, you need to prepare a bundle according to a certain standard. The template will create it for you, and pack it into a Zip
 archive, you just have to upload it on the site.
 
-To create a bundle-enabled add-in, use the `-B true` parameter when creating a solution.
-
 By default, a bundle is created for the Release configuration. No other action is required from you.
 
 If you want to override this behavior, for example add a license check and move it into a separate configuration, follow the instructions below.
