@@ -20,6 +20,8 @@ You can also move common business logic and UI into separate libraries that will
 
 Your .csproj might look like this
 
+**Variant 1:** 
+
 ```xml
 <Target Name="CopyFiles" AfterTargets="CoreBuild">
     <ItemGroup>
@@ -39,18 +41,41 @@ Your .csproj might look like this
 </Target>
 ```
 
+**Variant 2**
+
+```xml
+<Target Name="CopyFiles" AfterTargets="CoreBuild">
+    <ItemGroup>
+        <AddinItem Include="$(TargetDir)FileUsedOnlyByThisProject.txt" />
+        <!--If you do not need to add third-party files, remove this Target-->
+    </ItemGroup>
+
+    <PropertyGroup>
+        <RootDir>bin\AddIn $(RevitVersion) $(Configuration)\</RootDir>
+        <AddinDir>$(RootDir)$(SolutionName)\</AddinDir>
+    </PropertyGroup>
+
+    <Copy SourceFiles="@(AddinItem)" DestinationFolder="$(AddinDir)"/>
+    ...
+</Target>
+```
+
 ## External application project
 
 An external application project must contain code that adds external commands to the ribbon.
 
-- Create a new project and delete files except **Application.cs**, **.addin** manifest. Also leave images for buttons and ribbon extensions.
+- Create a new project and delete files except **Application.cs**, **.addin** manifest. This project will be used to link all libraries.
 - Open the .csproj file and change the line `<AddinDir>$(RootDir)$(AssemblyName)\</AddinDir>` to `<AddinDir>$(RootDir)$(SolutionName)\</AddinDir>`.
 - Add references to external command projects.
 - Open the **Application.cs** file and provide a link to the type of external command when creating a button.
 
+
+
 ### Example
 
 Your .csproj might look like this
+
+**Variant 1**
 
 ```xml
 <Target Name="CopyFiles" AfterTargets="CoreBuild">
@@ -60,6 +85,35 @@ Your .csproj might look like this
         <!--Files to copy to Revit add-ins folder-->
         <AddinItem Include="$(TargetDir)CommonLibrary1.dll" />
         <AddinItem Include="$(TargetDir)CommonLibrary2.dll" />
+    </ItemGroup>
+
+    <PropertyGroup>
+        <RootDir>bin\AddIn $(RevitVersion) $(Configuration)\</RootDir>
+        <AddinDir>$(RootDir)$(SolutionName)\</AddinDir>
+    </PropertyGroup>
+    
+    <Copy SourceFiles="@(RootItem)" DestinationFolder="$(RootDir)" />
+    <Copy SourceFiles="@(AddinItem)" DestinationFolder="$(AddinDir)"/>
+    ...
+</Target>
+```
+
+**Variant 2**
+
+You can add libraries from all projects in only one project, because they are copied to the bin folder of the project they are connected to
+
+```xml
+<Target Name="CopyFiles" AfterTargets="CoreBuild">
+        <ItemGroup>
+        <RootItem Include="$(ProjectDir)*.addin" />
+        <AddinItem Include="$(TargetDir)$(AssemblyName).*"/>
+        <!--Files to copy to Revit add-ins folder-->
+        <AddinItem Include="$(TargetDir)CommonLibrary1.dll" />
+        <AddinItem Include="$(TargetDir)CommonLibrary2.dll" />
+        <AddinItem Include="$(TargetDir)LibraryUsedOnlyByModule1.dll" />
+        <AddinItem Include="$(TargetDir)LibraryUsedOnlyByModule2.dll" />
+        <AddinItem Include="$(TargetDir)Module1.dll" />
+        <AddinItem Include="$(TargetDir)Module2.dll" />
     </ItemGroup>
 
     <PropertyGroup>
