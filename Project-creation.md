@@ -1,8 +1,10 @@
-Projects can be created in the IDE and using the command line. Some IDEs, such as Rider, do not support custom options when creating a project, and they will be created with
+Projects can be created in the IDE and using the command line. Some IDEs, such as Rider, do not support custom parameters when creating a project, and they will be created with
 default settings. Thus, using the command line is preferred.
 
-In Visual Studio 2022, optional parameters support has been added, so if you are using it, you can read this section for information only. All available settings will be displayed
+In Visual Studio 2022, custom parameters support has been added, so if you are using it, you can read this section for information only. All available settings will be displayed
 when creating a new project.
+
+If you use Rider and want to add support for custom parameters, put your thumbs up: https://youtrack.jetbrains.com/issue/RIDER-16759
 
 ----
 
