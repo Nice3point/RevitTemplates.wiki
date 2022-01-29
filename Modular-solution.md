@@ -132,11 +132,11 @@ Your Application.cs might look like this
 ```c#
 var panel = application.CreatePanel("Panel name", "RevitAddIn");
 
-var button1 = panel.AddPushButton(typeof(Module1.Commands.Command), "Module1 command");
+var button1 = panel.AddPushButton<Module1.Commands.Command>("Module1 command");
 button1.SetImage(RibbonImageUri);
 button1.SetLargeImage(RibbonLargeImageUri);
 
-var button2 = panel.AddPushButton(typeof(Module2.Commands.Command), "Module2 command");
+var button2 = panel.AddPushButton<Module2.Commands.Command>("Module2 command");
 button2.SetImage(RibbonImageUri);
 button2.SetLargeImage(RibbonLargeImageUri);
 ```
