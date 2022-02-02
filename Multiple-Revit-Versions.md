@@ -42,16 +42,16 @@ If there are a lot of configurations in the project, and you are not comfortable
 <Configurations>$(Configurations);Release R19;Release R20;Release R21;Release R22</Configurations>
 ```
 
-Nuget package [Revit_API_x64](https://www.nuget.org/packages/Revit_API_x64) is used to connect dependencies to Revit libraries.
+To add dependencies, use Nuget [packages](https://www.nuget.org/profiles/Nice3point):
 
 ```xml
 <ItemGroup>
-    <PackageReference Include="Revit_API_x64" Version="$(RevitVersion).*"/>
+    <PackageReference Include="Nice3point.Revit.RevitAPI" Version="$(RevitVersion).*"/>
+    <PackageReference Include="Nice3point.Revit.RevitAPIUI" Version="$(RevitVersion).*"/>
 </ItemGroup>
 ```
 
-If you are missing the libraries in this package, or it does not support the required Revit versions, you can use another one without any problems. Just remember that the Nuget
-version of the package must include wildcards `Version="$(RevitVersion).*"` to automatically include the correct version of the package, depending on the selected solution
+The Nuget package version must include wildcards `Version="$(RevitVersion).*"` to automatically include the correct version of the package, depending on the selected solution
 configuration.
 
 Why Nuget ? To support CI/CD pipelines. To build a project for Revit versions not installed on your computer.
