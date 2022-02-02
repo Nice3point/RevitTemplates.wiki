@@ -30,6 +30,10 @@ The command `dotnet new revit-sln -n RevitAddIn -P azure -B true` will create a 
 
 The command `dotnet new revit-sln -n RevitAddIn` will create a solution with default settings (table below).
 
+The command `dotnet new revit-addin -n RevitAddIn -A command -W modeless` will create an add-in called RevitAddIn with a modeless window, registered in the manifest as a Command.
+
+The command `dotnet new revit-addin -n RevitAddIn` will create an add-in with default settings (table below).
+
 # Solution template parameters
 
 Template name: **revit-sln**
