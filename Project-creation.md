@@ -1,3 +1,6 @@
+To create an add-in, you first need to create a solution, then create a project in the solution. The solution contains preconfigured configurations to support multiple Revit
+versions, installer, build system. The project will contain code for interacting with Revit.
+
 If you are using Visual Studio 2022 you can skip this article, all available options will be displayed when you create a solution/project.
 
 Other IDEs such as Rider do not support user settings, so use the command line or the project will be created with default settings.
@@ -151,6 +154,7 @@ If you used the command line to create, do not forget to connect the project to 
 # Recommendations
 
 You can speed up the build of the solution by disabling build of unnecessary projects:
+
 * Open Solution Properties.
 * Disable the build of the **Build** project in all solution configurations.
 * Make sure that the **Installer** project is built only in the **Installer** solution configuration.
