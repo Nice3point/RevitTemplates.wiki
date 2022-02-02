@@ -1,8 +1,6 @@
-Projects can be created in the IDE and using the command line. Some IDEs, such as Rider, do not support custom parameters when creating a project, and they will be created with
-default settings. Thus, using the command line is preferred.
+If you are using Visual Studio 2022 you can skip this article, all available options will be displayed when you create a solution/project.
 
-In Visual Studio 2022, custom parameters support has been added, so if you are using it, you can read this section for information only. All available settings will be displayed
-when creating a new project.
+Other IDEs such as Rider do not support user settings, so use the command line or the project will be created with default settings.
 
 | IDE    | Template | Example                                                                                                         |
 |--------|----------|-----------------------------------------------------------------------------------------------------------------|
@@ -13,8 +11,7 @@ when creating a new project.
 
 If you use Rider and want to add support for custom parameters, put your thumbs up: https://youtrack.jetbrains.com/issue/RIDER-16759
 
-
-----
+# Creating a Project Using the Command Line
 
 To view installed templates, enter the command: `dotnet new revit -l`
 
