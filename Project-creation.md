@@ -4,7 +4,15 @@ default settings. Thus, using the command line is preferred.
 In Visual Studio 2022, custom parameters support has been added, so if you are using it, you can read this section for information only. All available settings will be displayed
 when creating a new project.
 
+| IDE    | Template | Example                                                                                                         |
+|--------|----------|-----------------------------------------------------------------------------------------------------------------|
+| VS2022 | Solution | ![Image](https://user-images.githubusercontent.com/20504884/152126966-58cea5b5-bb50-4fce-bdfe-456e57537f68.png) |
+| VS2022 | Add-in   | ![Image](https://user-images.githubusercontent.com/20504884/152127623-a0c18156-1917-40ca-824b-11f412e57044.png) |
+| Rider  | Solution | ![Image](https://user-images.githubusercontent.com/20504884/152127958-38b0707c-b082-4097-9a59-0473c47d44c4.png) |
+| Rider  | Add-in   | ![Image](https://user-images.githubusercontent.com/20504884/152128147-2706093c-f9dd-461f-a5d8-69bdaa4ac64a.png) |
+
 If you use Rider and want to add support for custom parameters, put your thumbs up: https://youtrack.jetbrains.com/issue/RIDER-16759
+
 
 ----
 
