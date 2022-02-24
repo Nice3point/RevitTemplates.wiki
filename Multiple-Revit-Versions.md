@@ -2,6 +2,8 @@
 
 A solution configuration defines which projects in the solution are build, and which project configurations are used for specific projects within the solution.
 
+To build a project for multiple versions of Revit, you need to add configurations for each version.
+
 ```xml
 GlobalSection(SolutionConfigurationPlatforms) = preSolution
     Debug R19|Any CPU = Debug R19|Any CPU
@@ -17,11 +19,11 @@ EndGlobalSection
 
 ### Project configurations
 
+Project configurations create conditions for building for a specific version.
+
 All projects use the SDK style of .csproj files. Fewer lines, easier automation.
 
 Note: edit the .csproj file only manually. Don't use project properties in your IDE.
-
-Project configurations create conditions for building for a specific version.
 
 ```xml
 <PropertyGroup>
