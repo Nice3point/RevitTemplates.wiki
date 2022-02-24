@@ -2,7 +2,7 @@
 
 All projects use the SDK style of .csproj files. Fewer lines, easier automation.
 
-Open the **.csproj** file of your project, here you can find 2 blocks that control Revit versions.
+Open the **.csproj** file of your project, here you can find 3 blocks that control Revit versions.
 
 Note: edit the .csproj file only manually. Don't use project properties in your IDE.
 
@@ -51,8 +51,8 @@ Properties create conditions for automatically connecting the correct version of
 ```
 
 ------
-Accordingly, to add new configurations when a new version of Revit is released or deleting old ones, you need to update these blocks. Add new configurations in the first block.
-Copy the second block and update the values.
+Accordingly, to add new configurations when a new version of Revit is released or deleting old ones, you need to update these blocks. Add new solution and project configurations.
+Copy properties block and update the values.
 
 If there are a lot of configurations in the project, and you are not comfortable using horizontal scrolling, do something like this:
 
