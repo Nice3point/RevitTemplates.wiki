@@ -1,11 +1,3 @@
-# Solution/Project
-
-All projects use the SDK style of .csproj files. Fewer lines, easier automation.
-
-Open the **.csproj** file of your project, here you can find 3 blocks that control Revit versions.
-
-Note: edit the .csproj file only manually. Don't use project properties in your IDE.
-
 ### Solution configurations
 
 A solution configuration defines which projects in the solution are build, and which project configurations are used for specific projects within the solution.
@@ -24,6 +16,10 @@ EndGlobalSection
 ```
 
 ### Project configurations
+
+All projects use the SDK style of .csproj files. Fewer lines, easier automation.
+
+Note: edit the .csproj file only manually. Don't use project properties in your IDE.
 
 Project configurations create conditions for building for a specific version.
 
