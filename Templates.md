@@ -31,5 +31,5 @@ The template contains:
 - Customized .csproj file.
 - Customized .addin manifest.
 - Modal and modeless windows support.
-- Basic UI with styles support, converters.
+- Basic UI, converters.
 - Extension methods for more convenient work with ribbon and transactions.
