@@ -43,7 +43,7 @@ Add constants if you need to check a license or something else in your code.
 
 Match solution configurations and project configurations.
 
-![](http://joxi.ru/MAjNXaMC1b33xA.png)
+![](https://user-images.githubusercontent.com/20504884/172446740-82211e21-f29d-40ce-8df4-6d6984d9a593.png)
 
 More details about the configurations [here](https://github.com/Nice3point/RevitTemplates/wiki/Multiple-Installer-Versions).
 
