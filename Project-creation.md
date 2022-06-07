@@ -160,9 +160,8 @@ You can speed up the build of the solution by disabling build of unnecessary pro
 * Make sure that the **Installer** project is built only in the **Installer** solution configuration.
 
 Below are examples of solution and projects configurations:
-
 | Section           | Example configurations                                                                                                                                      |
 |-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Solution          | ![](http://dl3.joxi.net/drive/2021/12/21/0037/1994/2467786/86/b1ceaa2bfd.png)                                                                               |
-| Installer project | ![](http://dl4.joxi.net/drive/2021/12/21/0037/1994/2467786/86/42fc96d284.png)                                                                               |
-| Main project      | ![](http://dl3.joxi.net/drive/2021/12/21/0037/1994/2467786/86/a767874a0b.png) ![](http://dl3.joxi.net/drive/2021/12/21/0037/1994/2467786/86/990e24a7ed.png) |
+| Solution          | ![](https://user-images.githubusercontent.com/20504884/172445415-7980cfc5-0bba-46d3-99af-f44f0ae2dc11.png)                                                                               |
+| Installer project | ![](https://user-images.githubusercontent.com/20504884/172445510-66574343-7fca-439c-bfb2-3685d557a4c8.png)                                                                               |
+| Main project      | ![](https://user-images.githubusercontent.com/20504884/172445526-ae4deec0-7cd3-427e-8fce-05df9aa1e55b.png) ![](https://user-images.githubusercontent.com/20504884/172445524-def10ede-da89-42ea-bd88-eadc8db2a203.png) |
