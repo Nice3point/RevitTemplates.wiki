@@ -31,5 +31,7 @@ The template contains:
 - Customized .csproj file.
 - Customized .addin manifest.
 - Modal and modeless windows support.
-- Basic UI with styles support, converters.
-- Extension methods for more convenient work with ribbon and transactions.
+- WPF UI support.
+- Includes Microsoft.Toolkit.Mvvm library. [About](https://docs.microsoft.com/en-us/windows/communitytoolkit/mvvm/introduction)
+- Includes Nice3point.Revit.Extensions library. [About](https://github.com/Nice3point/RevitExtensions)
+- Includes Nuget RevitApi libraries.

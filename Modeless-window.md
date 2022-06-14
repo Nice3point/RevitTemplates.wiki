@@ -95,9 +95,9 @@ public class Command : IExternalCommand
 Call without parameters.
 
 ```c#
-public RelayCommand ViewModelCommand => new(_ =>
+public AsyncRelayCommand ViewModelCommand => new(async () =>
 {
-    Task.Run(() =>
+    await Task.Run(() =>
     {
         Command.EventHandler.Raise();
     });
@@ -107,9 +107,9 @@ public RelayCommand ViewModelCommand => new(_ =>
 For the variant with the overloaded **Raise** method.
 
 ```c#
-public RelayCommand ViewModelCommand => new(_ =>
+public AsyncRelayCommand ViewModelCommand => new(async () =>
 {
-    Task.Run(() =>
+    await Task.Run(() =>
     {
         Command.EventHandler.Raise(elementId);
     });
@@ -119,9 +119,9 @@ public RelayCommand ViewModelCommand => new(_ =>
 For variant with public **properties**.
 
 ```c#
-public RelayCommand ViewModelCommand => new(_ =>
+public AsyncRelayCommand ViewModelCommand => new(async () =>
 {
-    Task.Run(() =>
+    await Task.Run(() =>
     {
         Command.EventHandler.ElementId = elementId;
         Command.EventHandler.Raise();
