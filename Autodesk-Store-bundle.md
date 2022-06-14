@@ -1,7 +1,7 @@
 To publish your application to the Autodesk Store, you need to prepare a bundle according to a certain standard. The template will create it for you, and pack it into a Zip
 archive, you just have to upload it on the site.
 
-By default, a bundle is created for the Release configuration. No other action is required from you.
+**If you enabled bundle support when creating a solution, it will be created for all Release configurations. No other action is required from you.**
 
 If you want to override this behavior, for example add a license check and move it into a separate configuration, follow the instructions below.
 
@@ -43,7 +43,7 @@ Add constants if you need to check a license or something else in your code.
 
 Match solution configurations and project configurations.
 
-![](http://joxi.ru/MAjNXaMC1b33xA.png)
+![](https://user-images.githubusercontent.com/20504884/172446740-82211e21-f29d-40ce-8df4-6d6984d9a593.png)
 
 More details about the configurations [here](https://github.com/Nice3point/RevitTemplates/wiki/Multiple-Installer-Versions).
 

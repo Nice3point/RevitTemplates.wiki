@@ -18,12 +18,12 @@ If you use Rider and want to add support for custom parameters, put your thumbs 
 
 To view installed templates, enter the command: `dotnet new revit -l`
 
-![](http://dl4.joxi.net/drive/2021/11/17/0037/1994/2467786/86/c6808c0a7b.png)
+![](https://user-images.githubusercontent.com/20504884/172446133-7d91645a-9663-4054-8947-e3d92d737bf5.png)
 
 The second column contains the name by which the template can be created. You can add `-h` to the command to view information about the template. To make it look
 like `dotnet new revit-sln -h`.
 
-![](http://dl3.joxi.net/drive/2021/11/17/0037/1994/2467786/86/2a85dc000e.png)
+![](https://user-images.githubusercontent.com/20504884/172446356-78d18e0c-9ff0-4d78-910f-eaaa8ba3ecbf.png)
 
 You will see the available commands available when creating a template. They are needed so that your project is not cluttered with all unnecessary files. Your new project will be
 configured for specific tasks. For example, to select a pipeline, you can enter `--Pipeline GitHub`, or you can enter the short version `-P github`. The parameter value is not
@@ -160,9 +160,8 @@ You can speed up the build of the solution by disabling build of unnecessary pro
 * Make sure that the **Installer** project is built only in the **Installer** solution configuration.
 
 Below are examples of solution and projects configurations:
-
 | Section           | Example configurations                                                                                                                                      |
 |-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Solution          | ![](http://dl3.joxi.net/drive/2021/12/21/0037/1994/2467786/86/b1ceaa2bfd.png)                                                                               |
-| Installer project | ![](http://dl4.joxi.net/drive/2021/12/21/0037/1994/2467786/86/42fc96d284.png)                                                                               |
-| Main project      | ![](http://dl3.joxi.net/drive/2021/12/21/0037/1994/2467786/86/a767874a0b.png) ![](http://dl3.joxi.net/drive/2021/12/21/0037/1994/2467786/86/990e24a7ed.png) |
+| Solution          | ![](https://user-images.githubusercontent.com/20504884/172445415-7980cfc5-0bba-46d3-99af-f44f0ae2dc11.png)                                                                               |
+| Installer project | ![](https://user-images.githubusercontent.com/20504884/172445510-66574343-7fca-439c-bfb2-3685d557a4c8.png)                                                                               |
+| Main project      | ![](https://user-images.githubusercontent.com/20504884/172445526-ae4deec0-7cd3-427e-8fce-05df9aa1e55b.png) ![](https://user-images.githubusercontent.com/20504884/172445524-def10ede-da89-42ea-bd88-eadc8db2a203.png) |

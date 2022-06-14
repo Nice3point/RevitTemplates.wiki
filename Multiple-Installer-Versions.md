@@ -37,8 +37,8 @@ Assemblies for different versions of Revit will be grouped into one installer wi
 
 Match solution configurations and project configurations. It is better to do it using IDE tools, so as not to make mistakes with project GUIDs.
 
-![](http://dl3.joxi.net/drive/2021/12/07/0037/1994/2467786/86/c12402b011.png)
-![](http://joxi.ru/brRMbo8FL91VLA.png)
+![](https://user-images.githubusercontent.com/20504884/172446613-84dfd3fd-a102-46a1-9692-12e58bec58ff.png)
+![](https://user-images.githubusercontent.com/20504884/172446656-c744b55f-166d-4113-a0ad-df164bcfdd00.png)
 
 Solution configuration should target specific project configurations. Turn off unused ones to speed up project build. More details about this are
 written [here](https://github.com/Nice3point/RevitTemplates/wiki/Project-creation#recommendations).
