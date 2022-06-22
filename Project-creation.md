@@ -3,7 +3,7 @@ versions, installer, build system. The project will contain code for interacting
 
 If you are using Visual Studio 2022 you can skip this article, all available options will be displayed when you create a solution/project.
 
-Be sure to check the box **"Put solution and project in same directory"**.
+When creating a solution, be sure to check the box **"Put solution and project in same directory"**.
 
 Other IDEs such as Rider do not support user settings, so use the command line or the project will be created with default settings.
 
