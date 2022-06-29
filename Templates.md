@@ -33,5 +33,7 @@ The template contains:
 - Modal and modeless windows support.
 - WPF UI support.
 - Includes Microsoft.Toolkit.Mvvm library. [About](https://docs.microsoft.com/en-us/windows/communitytoolkit/mvvm/introduction)
+- Includes Microsoft.Xaml.Behaviors.Wpf library. [About](https://github.com/microsoft/XamlBehaviorsWpf)
 - Includes Nice3point.Revit.Extensions library. [About](https://github.com/Nice3point/RevitExtensions)
-- Includes Nuget RevitApi libraries.
+- Includes Nice3point.Revit.Api libraries. [About](https://github.com/Nice3point/RevitApi)
+- Includes Serilog library (optional). [About](https://github.com/serilog/serilog)

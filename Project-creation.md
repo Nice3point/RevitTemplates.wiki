@@ -142,6 +142,17 @@ Template name: **revit-addin**
             <td>Modeless</td>
             <td>The add-in will have a window that does not block Revit</td>
         </tr>
+        <tr>
+            <td rowspan="2">-L</td>
+            <td rowspan="2">Serilog support</td>
+            <td>true</td>
+            <td>Support enabled</td>
+            <td rowspan="2">false</td>
+        </tr>
+        <tr>
+            <td>false</td>
+            <td>Support disabled</td>
+        </tr>
     </tbody>
 </table>
 
