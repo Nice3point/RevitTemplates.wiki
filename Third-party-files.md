@@ -13,6 +13,15 @@ project file **AddinItem**.
 </ItemGroup>
 ```
 
+Adding all project files (not recommended, some libraries can only be used for compilation):
+
+```xml
+<ItemGroup>
+    <RootItem Include="$(ProjectDir)*.addin" />
+    <AddinItem Include="$(TargetDir)*" />
+</ItemGroup>
+```
+
 You can add both individual files and groups of files. It makes sense to add different tag names only when the output folder is different. You can find the names of the dll files
 in the **bin** folder.
 

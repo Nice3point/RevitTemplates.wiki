@@ -143,8 +143,7 @@ button2.SetLargeImage(RibbonLargeImageUri);
 
 ## Build project
 
-To have Nuke include the files in the installer, open the **Build/Build.Properties.cs** file. In the Projects field, list the name of all projects that contain files for Revit (
-projects based on the **revit-addin** template).
+To have Nuke do a full cleanup of your projects and temporary files during the build, open the **Build/Build.Properties.cs** file. This is necessary to remove obsolete files, or previously disabled libraries that are stored in the temporary folder
 
 ### Example
 
@@ -159,7 +158,6 @@ partial class Build
         "Module1",
         "Module2"
     };
-    ...
 }
 ```
 

@@ -1,17 +1,19 @@
 ﻿Modeless window — a window that does not block Revit and other programs.
 
-Any changes to the model outside of the Revit context will throw an exception. Model changes must be called by the **Raise()** method of the **ExternalEvent** class.
+Any changes to the model outside the Revit context will throw an exception. Model changes must be called by the **Raise()** method of the **ExternalEvent** class.
 
 The templates provide simple and easily extensible calls to external events with support for parameters.
 
+## Remarks
+
+In the latest versions, ExternalEventHandler has been moved to the [RevitToolkit](https://github.com/Nice3point/RevitToolkit#ExternalEvents) library.
+
 ## Usage
 
-- Create a handler inherited from the **BaseEventHandler** class.
+- Create a handler inherited from the **ExternalEventHandler** class.
 - Override the **Execute** method and write your code in it that modifies the Revit model.
-- In the **IExternalCommand** or **IExternalApplication** class (for handlers used by multiple external commands), create a **static** instance of your new handler.
-- Call `Command.EventHandler.Raise()` in your code, where:
-    - `Command` - command inherited from **IExternalCommand**
-    - `EventHandler` - event handler inherited from **BaseEventHandler**
+- In the **ExternalCommand** or another class that is in the context of the Revit api, create instance of your new handler.
+- Call `Raise()` method in your code
 
 Optional:
 
@@ -21,12 +23,10 @@ All the necessary files have already been added to the templates, so you can do 
 
 ## Examples
 
-### Commands/Handlers/CommandEventHandler.cs
-
 Implementing an external event without parameters.
 
 ```c#
-public class CommandEventHandler : BaseEventHandler
+public class CommandEventHandler : ExternalEventHandler
 {
     public override void Execute(UIApplication app)
     {
@@ -41,14 +41,15 @@ public class CommandEventHandler : BaseEventHandler
 Implementing an external event using the **Raise** method overload.
 
 ```c#
-public class CommandEventHandler : BaseEventHandler
+public class CommandEventHandler : ExternalEventHandler
 {
     private ElementId _elementId;
     public override void Execute(UIApplication app)
     {
+        var document = app.ActiveUIDocument.Document;
         TransactionManager.CreateTransaction(RevitApi.Document, "Transaction", () =>
         {
-            RevitApi.Document.Delete(_elementId);
+            document.Delete(_elementId);
         });
     }
 
@@ -63,43 +64,44 @@ public class CommandEventHandler : BaseEventHandler
 Implementation of an external event with the addition of public **properties**.
 
 ```c#
-public class CommandEventHandler : BaseEventHandler
+public class CommandEventHandler : ExternalEventHandler
 {
     public ElementId ElementId { get; set; }
     public override void Execute(UIApplication app)
     {
+        var document = app.ActiveUIDocument.Document;
         TransactionManager.CreateTransaction(RevitApi.Document, "Transaction", () =>
         {
-            RevitApi.Document.Delete(ElementId);
+            document.Delete(ElementId);
         });
-    }
-}
-```
-
-### Commands/Command.cs
-
-A static handler instance has been added to the class. To call an external event, you need to refer to this field from your code. You can add as many handlers as you need.
-
-```c#
-public class Command : IExternalCommand
-{
-    public static readonly CommandEventHandler EventHandler = new();
-    public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
-    {
     }
 }
 ```
 
 ### Call from code
 
+```c#
+public class Command : ExternalCommand
+{
+    public static readonly CommandEventHandler EventHandler = new();
+    public override void Execute()
+    {
+        var eventHandler = new CommandEventHandler();
+        eventHandler.Raise();
+    }
+}
+```
+
 Call without parameters.
 
 ```c#
+public CommandEventHandler CommandEventHandler { get; }
+
 public AsyncRelayCommand ViewModelCommand => new(async () =>
 {
     await Task.Run(() =>
     {
-        Command.EventHandler.Raise();
+        CommandEventHandler.Raise();
     });
 });
 ```
@@ -107,11 +109,13 @@ public AsyncRelayCommand ViewModelCommand => new(async () =>
 For the variant with the overloaded **Raise** method.
 
 ```c#
+public CommandEventHandler CommandEventHandler { get; }
+
 public AsyncRelayCommand ViewModelCommand => new(async () =>
 {
     await Task.Run(() =>
     {
-        Command.EventHandler.Raise(elementId);
+        CommandEventHandler.Raise(elementId);
     });
 });
 ```
@@ -119,12 +123,14 @@ public AsyncRelayCommand ViewModelCommand => new(async () =>
 For variant with public **properties**.
 
 ```c#
+public CommandEventHandler CommandEventHandler { get; }
+
 public AsyncRelayCommand ViewModelCommand => new(async () =>
 {
     await Task.Run(() =>
     {
-        Command.EventHandler.ElementId = elementId;
-        Command.EventHandler.Raise();
+        CommandEventHandler.ElementId = elementId;
+        CommandEventHandler.Raise();
     });
 });
 ```
