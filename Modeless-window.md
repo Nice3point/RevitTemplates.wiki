@@ -83,7 +83,6 @@ public class CommandEventHandler : ExternalEventHandler
 ```c#
 public class Command : ExternalCommand
 {
-    public static readonly CommandEventHandler EventHandler = new();
     public override void Execute()
     {
         var eventHandler = new CommandEventHandler();
