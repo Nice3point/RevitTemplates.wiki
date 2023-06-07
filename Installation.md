@@ -8,14 +8,13 @@ Or use the universal one, which will install the latest version:
   dotnet new -i Nice3point.Revit.Templates
 ```
 
-Open Command Prompt, Powershell, or another terminal, paste the command and press Enter.
+Open terminal, paste the command and press Enter.
 
 Templates installed via DotNet are supported by all IDEs.
 
 # Install .Net SDK
 
-Go to the website https://dotnet.microsoft.com/download, click the big blue button **"Download .NET SDK x64"** in the center of the screen, download and install the package. It is
-needed to build the project.
+Latest version: https://dotnet.microsoft.com/download
 
 # Install Nuke Global Tool
 

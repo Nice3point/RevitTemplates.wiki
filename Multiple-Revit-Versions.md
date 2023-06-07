@@ -21,7 +21,7 @@ EndGlobalSection
 
 Project configurations create conditions for building for a specific version.
 
-All projects use the SDK style of .csproj files. Fewer lines, easier automation.
+All projects use the SDK .csproj style
 
 Note: edit the .csproj file only manually. Don't use project properties in your IDE.
 

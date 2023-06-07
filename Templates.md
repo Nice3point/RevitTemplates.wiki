@@ -27,14 +27,13 @@ More details about WixSharp [here](https://github.com/oleg-shilo/wixsharp).
 
 The template contains:
 
-- Customized ribbon.
-- Customized .csproj file.
-- Customized .addin manifest.
-- Modal and modeless windows support.
-- WPF support.
+- Customized ribbon
+- Customized .csproj file
+- Customized .addin manifest
+- Modal and modeless windows support
+- WPF support
 - Includes Nice3point.Revit.Api libraries. [About](https://github.com/Nice3point/RevitApi)
 - Includes Nice3point.Revit.Toolkit library. [About](https://github.com/Nice3point/RevitToolkit)
 - Includes Nice3point.Revit.Extensions library. [About](https://github.com/Nice3point/RevitExtensions)
-- Includes Microsoft.Toolkit.Mvvm library. [About](https://docs.microsoft.com/en-us/windows/communitytoolkit/mvvm/introduction)
-- Includes Microsoft.Xaml.Behaviors.Wpf library. [About](https://github.com/microsoft/XamlBehaviorsWpf)
+- Includes CommunityToolkit.Mvvm. [About](https://docs.microsoft.com/en-us/windows/communitytoolkit/mvvm/introduction)
 - Includes Serilog library (optional). [About](https://github.com/serilog/serilog)

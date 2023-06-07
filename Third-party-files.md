@@ -13,7 +13,7 @@ project file **AddinItem**.
 </ItemGroup>
 ```
 
-Adding all project files (not recommended, some libraries can only be used for compilation):
+All project files from bin folder:
 
 ```xml
 <ItemGroup>
