@@ -33,6 +33,10 @@ But here are some tips to help you:
 - Remove **Application.cs** file and manifest **.addin** from there.
 - Open the .csproj file and remove `<Target Name="CopyFiles" AfterTargets="CoreBuild">` block.
 
+**Remarks**
+
+In general, the solution should have one main project with Application.cs files, and a manifest, and as many additional projects as you like
+
 ## Output files
 
 ```text
