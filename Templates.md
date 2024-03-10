@@ -51,6 +51,8 @@ The template contains:
 - Customized .csproj file
 - Modal and modeless windows support uses WPF (optional)
 
+Note: creating a project without UI based on this template will create a completely empty project, great for writing libraries for your plugins
+
 ![изображение](https://github.com/Nice3point/RevitTemplates/assets/20504884/457de472-21a2-4e5d-bb94-ce92158f1481)
 
 # Revit AddIn Solution
@@ -65,9 +67,9 @@ The template contains:
 - CI\CD support
 - "Run configurations" for JetBrains Rider
 
-When creating a solution, be sure to check the box **"Put solution and project in same directory"**.
+When creating a solution, be sure to check the box **"Put solution and project in the same directory"**.
 
-##### You should start creating a plugin from this solution template, and create all plugins in it, in the `source` folder
+##### You should start creating a plugin using this solution template, and create all plugins in it, in the `source` folder
 
 ### Nuke
 
