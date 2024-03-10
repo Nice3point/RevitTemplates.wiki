@@ -3,6 +3,14 @@ And you can use them in CLI or in your favourite IDE, such as **Visual Studio** 
 
 More information about dotnet templates: https://github.com/dotnet/templating/wiki/Available-templates-for-dotnet-new
 
+<!-- TOC -->
+# Templates:
+* [Revit AddIn](#revit-addin) - template for creating single dll add-in
+* [Revit AddIn Application](#revit-addin-application) - template for creating an empty application for Revit add-in
+* [Revit AddIn Module](#revit-addin-module) - template for creating an empty module for Revit add-in
+* [Revit AddIn Solution](#revit-addin-solution) - template for creating a solution for Revit add-ins
+<!-- TOC -->
+
 # Revit AddIn
 
 Suitable for single Dll add-ins.
@@ -69,7 +77,7 @@ The template contains:
 
 When creating a solution, be sure to check the box **"Put solution and project in the same directory"**.
 
-##### You should start creating a plugin using this solution template, and create all plugins in it, in the `source` folder
+**You should start creating a plugin using this solution template, and create all plugins in it, in the `source` folder**
 
 ### Nuke
 
