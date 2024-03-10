@@ -22,14 +22,16 @@ archive, you just have to upload it on the site.
 
 ```text
 📂output
- ┗📜RevitAddIn.bundle.zip
-   ┗📂Contents
-     ┣📂2020
-     ┃ ┣📜RevitAddIn.addin
-     ┃ ┗📂RevitAddIn
-     ┃   ┗📜RevitAddIn.dll    
-     ┗📂2021
-       ┣📜RevitAddIn.addin
-       ┗📂RevitAddIn
-         ┗📜RevitAddIn.dll
+ ┗📜RevitAddIn.zip
+   ┗📂RevitAddIn.bundle
+     ┣📜PackageContents.xml
+     ┗📂Contents
+       ┣📂2020
+       ┃ ┣📜RevitAddIn.addin
+       ┃ ┗📂RevitAddIn
+       ┃   ┗📜RevitAddIn.dll    
+       ┗📂2021
+         ┣📜RevitAddIn.addin
+         ┗📂RevitAddIn
+           ┗📜RevitAddIn.dll
 ```

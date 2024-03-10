@@ -1,12 +1,73 @@
-﻿# Solution template
+﻿All templates are fully supported by dotnet. 
+And you can use them in CLI or in your favourite IDE, such as **Visual Studio** or **JetBrains Rider**. 
+
+More information about dotnet templates: https://github.com/dotnet/templating/wiki/Available-templates-for-dotnet-new
+
+# Revit AddIn
+
+Suitable for single Dll add-ins.
+
+Contains options for creating Revit libraries or add-ins with user interface. 
+Support for multiple Revit versions and different versions of DotNet is available by default.
 
 The template contains:
 
-- Nuke build system.
-- Run configurations for JetBrains Rider.
-- Auxiliary files like .gitignore, Readme.md, which are usually created in each solution.
-- Installer project.
-- CI\CD support.
+- Customized ribbon
+- Customized .csproj file
+- Customized .addin manifest
+- Modal and modeless windows support uses WPF (optional)
+- Includes Nice3point.Revit.Api libraries. [About](https://github.com/Nice3point/RevitApi)
+- Includes Nice3point.Revit.Toolkit library. [About](https://github.com/Nice3point/RevitToolkit)
+- Includes Nice3point.Revit.Extensions library. [About](https://github.com/Nice3point/RevitExtensions)
+- Includes CommunityToolkit.Mvvm (optional). [About](https://docs.microsoft.com/en-us/windows/communitytoolkit/mvvm/introduction)
+- Includes Microsoft.Extensions.DependencyInjection (optional). [About](https://learn.microsoft.com/ru-ru/dotnet/core/extensions/dependency-injection-usage)
+- Includes Microsoft.Extensions.Hosting (optional). [About](https://learn.microsoft.com/ru-ru/dotnet/core/extensions/dependency-injection-usage)
+- Includes Serilog library (optional). [About](https://github.com/serilog/serilog)
+
+![изображение](https://github.com/Nice3point/RevitTemplates/assets/20504884/5a5a98c6-725a-48a5-ac5e-3aec889b47cb)
+
+# Revit AddIn Application
+
+Suitable for modular add-ins. Which involves multiple submodules and one main application that adds them to the Revit ribbon.
+
+Support for multiple Revit versions and different versions of DotNet is available by default.
+
+The template contains:
+
+- Customized ribbon
+- Customized .csproj file
+- Customized .addin manifest
+
+![изображение](https://github.com/Nice3point/RevitTemplates/assets/20504884/f44ccf0c-0a5e-4d47-874b-94ca0d5b0a85)
+
+# Revit AddIn Module
+
+Suitable for modular add-ins. Which involves multiple submodules and one main application that adds them to the Revit ribbon.
+
+Support for multiple Revit versions and different versions of DotNet is available by default.
+
+The template contains:
+
+- Customized .csproj file
+- Modal and modeless windows support uses WPF (optional)
+
+![изображение](https://github.com/Nice3point/RevitTemplates/assets/20504884/457de472-21a2-4e5d-bb94-ce92158f1481)
+
+# Revit AddIn Solution
+
+Solution template. Suitable for enterprise development. Contains build system, installer, preconfigured folder structure.
+
+The template contains:
+
+- `Nuke` build system
+- Auxiliary files like `.gitignore`, `Readme.md`, which are usually created in each solution
+- Installer project
+- CI\CD support
+- "Run configurations" for JetBrains Rider
+
+When creating a solution, be sure to check the box **"Put solution and project in same directory"**.
+
+##### You should start creating a plugin from this solution template, and create all plugins in it, in the `source` folder
 
 ### Nuke
 
@@ -23,17 +84,4 @@ WixSharp was chosen as the installer, it is, like Nuke, based on a console appli
 
 More details about WixSharp [here](https://github.com/oleg-shilo/wixsharp).
 
-# AddIn template
-
-The template contains:
-
-- Customized ribbon
-- Customized .csproj file
-- Customized .addin manifest
-- Modal and modeless windows support
-- WPF support
-- Includes Nice3point.Revit.Api libraries. [About](https://github.com/Nice3point/RevitApi)
-- Includes Nice3point.Revit.Toolkit library. [About](https://github.com/Nice3point/RevitToolkit)
-- Includes Nice3point.Revit.Extensions library. [About](https://github.com/Nice3point/RevitExtensions)
-- Includes CommunityToolkit.Mvvm. [About](https://docs.microsoft.com/en-us/windows/communitytoolkit/mvvm/introduction)
-- Includes Serilog library (optional). [About](https://github.com/serilog/serilog)
+![изображение](https://github.com/Nice3point/RevitTemplates/assets/20504884/51e8ca10-68fd-48a5-8bef-63bb7b49d142)
