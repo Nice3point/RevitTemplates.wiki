@@ -23,7 +23,7 @@ Just create a project, and it will already be ready to run in Revit.
 
 - The template already contains startup configurations, and you can run Debug for any Revit version without any setup.
 - Support for multiple Revit versions and different .Net versions is available by default.
-- The template provides the ability to create add-ins with or without a user interface, and more experienced developers can enable dependency injection and logging
+- The template provides the ability to create add-ins with or without a user interface, and more experienced developers can enable dependency injection and logging.
 
 ![изображение](https://github.com/Nice3point/RevitTemplates/assets/20504884/5a5a98c6-725a-48a5-ac5e-3aec889b47cb)
 
@@ -32,7 +32,7 @@ Just create a project, and it will already be ready to run in Revit.
 Suitable for modular add-ins.
 Option for developers who want to create a distributed scalable application.
 
-This template creates a main empty application containing only the entry point file and .addin manifest to connect the add-in plugin to the Revit ribbon.
+This template creates a main empty application containing only the entry point file and .addin manifest to connect the add-in to the Revit ribbon.
 
 Optionally, you can enable Dependency injection support, where this application becomes a dependency provider for other modules.
 
@@ -45,6 +45,8 @@ Option for developers who want to create a distributed scalable application.
 
 This template creates an empty module with or without user interface, containing files and dependencies necessary to implement the business logic.
 
+The `Inject dependecies` option instead of creating an IExternalCommand will create a class that receives all dependencies from the main application.
+
 After creating a project based on this template, you have to add a dependency to this project from [Revit AddIn Application](#revit-addin-application)
 
 Note: creating a project without UI based on this template will create a completely empty project, great for writing libraries for your plugins
@@ -54,7 +56,7 @@ Note: creating a project without UI based on this template will create a complet
 # Revit AddIn Solution
 
 Solution template. 
-Suitable for enterprise development and developers who need a ready-made project structure with all core files, build system and installer
+Suitable for enterprise development and developers who need a ready-made project structure with all core files, build system and installer.
 
 The template contains:
 
