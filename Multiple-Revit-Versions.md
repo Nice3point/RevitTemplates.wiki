@@ -3,7 +3,7 @@ To write code incompatible with different Revit versions, use the directives **#
 To write code for the required Revit version, switch the solution configuration to match the condition, otherwise the compiler will mark the code as unused and your IDE's
 autocomplete will not work.
 
-Code specific to a specific API version, wrap it in a block:
+Code specific to a particular API version, wrap it in a block:
 
 ```c#
 #if REVIT2021
@@ -15,7 +15,7 @@ The https://github.com/Nice3point/Revit.Build.Tasks package generates preprocess
 
 ### Examples
 
-To support the latest APIs in earlier Revit versions:
+To support the latest APIs in legacy Revit versions:
 
 ```c#
 #if REVIT2021_OR_GREATER
@@ -62,7 +62,7 @@ Project configurations create conditions for building for a specific version.
 
 All projects use the SDK .csproj style
 
-Note: edit the .csproj file only manually. Don't use project properties in your IDE.
+Note: edit the `.csproj` file only manually. Don't use project properties in your IDE.
 
 ```xml
 <PropertyGroup>
@@ -78,7 +78,7 @@ Solution and project configuration names may differ, but the templates use the s
 
 ### Properties
 
-Properties create conditions for automatically adding a right Revit API version of the Revit API, and compiling the project with supported methods and properties specific to that version.
+Properties create conditions for automatically adding a right Revit API version, and compiling the project with supported methods and properties specific to that version.
 
 ```xml
 <PropertyGroup Condition="$(Configuration.Contains('R19'))">
@@ -92,6 +92,7 @@ Properties create conditions for automatically adding a right Revit API version 
 ```
 
 ------
+
 Accordingly, to add new configurations when a new version of Revit is released or deleting old ones, you need to update these blocks. Add new solution and project configurations.
 Copy properties block and update the values.
 
