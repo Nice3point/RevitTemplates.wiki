@@ -47,7 +47,7 @@ This template creates an empty module with or without user interface, containing
 
 The `Inject dependecies` option instead of creating an IExternalCommand will create a class that receives all dependencies from the main application.
 
-After creating a project based on this template, you have to add a dependency to this project from [Revit AddIn Application](#revit-addin-application)
+After creating a project based on this template, you have to add a `reference` to this project from [Revit AddIn Application](#revit-addin-application)
 
 Note: creating a project without UI based on this template will create a completely empty project, great for writing libraries for your plugins
 
