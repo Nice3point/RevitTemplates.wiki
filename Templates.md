@@ -14,6 +14,8 @@ This template supports Revit 2020-2025 versions out of the box.
 * [Revit AddIn Solution](#revit-addin-solution) - template for creating a solution for Revit add-ins.
 <!-- TOC -->
 
+If you are not sure what options to choose when creating a project, keep everything as default, templates uses optimal and frequently used settings. Or explore the examples before you start: https://github.com/Nice3point/RevitTemplates/tree/develop/samples
+
 # Revit AddIn
 
 Suitable for single project add-ins. 
