@@ -7,6 +7,7 @@
 
 # Advanced
 
+* [Third-party files](https://github.com/Nice3point/RevitTemplates/wiki/Third-party-files)
 * [Continuous Integration](https://github.com/Nice3point/RevitTemplates/wiki/Continuous-Integration)
 * [Multiple Installers](https://github.com/Nice3point/RevitTemplates/wiki/Multiple-Installers)
 * [Autodesk Store bundle](https://github.com/Nice3point/RevitTemplates/wiki/Autodesk-Store-bundle)
