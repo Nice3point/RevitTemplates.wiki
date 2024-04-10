@@ -1,9 +1,8 @@
-﻿All templates are fully supported by dotnet.
-And you can use them in CLI or in your favourite IDE, such as **Visual Studio** or **JetBrains Rider**.
+﻿All templates are fully supported by .Net. And you can use them in your favourite IDE, such as **Visual Studio** or **JetBrains Rider** or CLI.
 
-More information about dotnet templates: https://github.com/dotnet/templating/wiki/Available-templates-for-dotnet-new
+These templates supports Revit 2020-2025 versions out of the box and can be extended without any limitations.
 
-This template supports Revit 2020-2025 versions out of the box.
+More information about dotnet templates: https://github.com/dotnet/templating/wiki
 
 <!-- TOC -->
 # Templates:
@@ -14,7 +13,7 @@ This template supports Revit 2020-2025 versions out of the box.
 * [Revit AddIn Solution](#revit-addin-solution) - template for creating a solution for Revit add-ins.
 <!-- TOC -->
 
-If you are not sure what options to choose when creating a project, keep everything as default, templates uses optimal and frequently used settings. Or explore the examples before you start: https://github.com/Nice3point/RevitTemplates/tree/develop/samples
+If you are not sure what options to choose when creating a project, keep everything as default, templates uses optimal and frequently used settings. Or explore the samples before you start: https://github.com/Nice3point/RevitTemplates/tree/develop/samples
 
 # Revit AddIn
 
@@ -47,11 +46,11 @@ Option for developers who want to create a distributed scalable application.
 
 This template creates an empty module with or without user interface, containing files and dependencies necessary to implement the business logic.
 
-The `Inject dependecies` option instead of creating an IExternalCommand will create a class that receives all dependencies from the main application.
+The `Inject dependecies` option instead of creating an IExternalCommand will create a class that receives all dependencies from the `Revit AddIn Application`. Suitable for IoC use cases.
 
 After creating a project based on this template, you have to add a `reference` to this project from [Revit AddIn Application](#revit-addin-application)
 
-Note: creating a project without UI based on this template will create a completely empty project, great for writing libraries for your plugins
+Note: creating a project without UI based on this template will create a completely empty project, great for writing libraries for your add-in.
 
 ![изображение](https://github.com/Nice3point/RevitTemplates/assets/20504884/28f8e900-34e2-431a-8054-c29f1e901f78)
 
