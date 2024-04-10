@@ -1,6 +1,6 @@
 To write code incompatible with different Revit versions, use the directives **#if**, **#elif**, **#else**, **#endif**.
 
-To write code for the required Revit version, set the solution configuration in your IDE interface to match that version, for example select `Debug R21` for Revit 2021.
+To write code for the required Revit version, set the solution configuration in your IDE interface to match that version, for example select `Debug R25` for Revit 2025.
 
 Code specific to that API version, wrap in a block:
 
