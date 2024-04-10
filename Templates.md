@@ -1,4 +1,4 @@
-﻿All templates are fully supported by .Net. And you can use them in your favourite IDE, such as **Visual Studio** or **JetBrains Rider** or CLI.
+﻿All templates are fully supported by .Net, and you can use them in your favourite IDE, such as **Visual Studio**, **JetBrains Rider** or CLI.
 
 These templates supports Revit 2020-2025 versions out of the box and can be extended without any limitations.
 
@@ -8,12 +8,12 @@ More information about dotnet templates: https://github.com/dotnet/templating/wi
 # Templates:
 
 * [Revit AddIn](#revit-addin) - template for creating single project add-in.
-* [Revit AddIn Application](#revit-addin-application) - template for creating an empty application for Revit add-in.
+* [Revit AddIn Application](#revit-addin-application) - template for creating an empty Revit add-in application.
 * [Revit AddIn Module](#revit-addin-module) - template for creating an empty module for Revit add-in application.
 * [Revit AddIn Solution](#revit-addin-solution) - template for creating a solution for Revit add-ins.
 <!-- TOC -->
 
-If you are not sure what options to choose when creating a project, keep everything as default, templates uses optimal and frequently used settings. Or explore the samples before you start: https://github.com/Nice3point/RevitTemplates/tree/develop/samples
+If you are not sure what options to choose when creating a project, keep everything by default, templates uses optimal and frequently used settings. Or explore the samples before you start: https://github.com/Nice3point/RevitTemplates/tree/develop/samples
 
 # Revit AddIn
 
@@ -25,6 +25,8 @@ Just create a project, and it will already be ready to run in Revit.
 - The template already contains startup configurations, and you can run Debug for any Revit version without any setup.
 - Support for multiple Revit versions and different .Net versions is available by default.
 - The template provides the ability to create add-ins with or without a user interface, and more experienced developers can enable dependency injection and logging.
+- Choose whatever features you want, it's all optional.
+
 
 ![изображение](https://github.com/Nice3point/RevitTemplates/assets/20504884/5a5a98c6-725a-48a5-ac5e-3aec889b47cb)
 
@@ -59,10 +61,10 @@ Note: creating a project without UI based on this template will create a complet
 Solution template. 
 Suitable for enterprise development and developers who need a ready-made project structure with all core files, build system and installer.
 
-The template contains:
+This template contains:
 
 - `Nuke` build system
-- Installer project
+- Installer project, that generates an .msi package
 - Auxiliary files such as `.gitignore`, `Changelog.mb` which are usually created in each solution. `Readme.md` contains documentation and instructions for building the project.
 - CI\CD setup
 - JetBrains Rider `Run configurations`
@@ -95,7 +97,7 @@ More details about WixSharp [here](https://github.com/oleg-shilo/wixsharp).
 - Nice3point.Revit.Api [About](https://github.com/Nice3point/RevitApi)
 - Nice3point.Revit.Toolkit [About](https://github.com/Nice3point/RevitToolkit)
 - Nice3point.Revit.Extensions [About](https://github.com/Nice3point/RevitExtensions)
-- Microsoft.Extensions.DependencyInjection (optional) [About](https://learn.microsoft.com/ru-ru/dotnet/core/extensions/dependency-injection-usage)
-- Microsoft.Extensions.Hosting (optional) [About](https://learn.microsoft.com/ru-ru/dotnet/core/extensions/dependency-injection-usage)
+- Microsoft.Extensions.DependencyInjection (optional) [About](https://learn.microsoft.com/en-us/dotnet/core/extensions/dependency-injection-usage)
+- Microsoft.Extensions.Hosting (optional) [About](https://learn.microsoft.com/en-us/dotnet/core/extensions/dependency-injection-usage)
 - Serilog (optional) [About](https://github.com/serilog/serilog)
 - Autodesk.PackageBuilder (optional) [About](https://www.nuget.org/packages/Autodesk.PackageBuilder)
