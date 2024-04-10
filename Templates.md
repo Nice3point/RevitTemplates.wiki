@@ -35,9 +35,11 @@ Just create a project, and it will already be ready to run in Revit.
 Suitable for modular add-ins.
 Option for developers who want to create a distributed scalable application.
 
-This template creates a main empty application containing only the entry point file and .addin manifest to connect the add-in to the Revit ribbon.
+This template creates a main empty application containing only the entry point file and .addin manifest.
 
 Optionally, you can enable Dependency injection support, where this application becomes a dependency provider for other modules.
+
+Project based on this template should be used to combine all modules and connect them to the Revit ribbon, and it should not contain business logic if you plan to create a modular application.
 
 ![изображение](https://github.com/Nice3point/RevitTemplates/assets/20504884/f44ccf0c-0a5e-4d47-874b-94ca0d5b0a85)
 
