@@ -10,7 +10,7 @@ Code specific to that API version, wrap in a block:
 #endif
 ```
 
-The https://github.com/Nice3point/Revit.Build.Tasks package generates preprocessor directives automatically based on your project configuration, just add this Nuget package to your project and you will get generated constants like `REVIT2025`, `REVIT2025_OR_GREATER`, `REVIT2024_OR_GREATER`.
+The https://github.com/Nice3point/Revit.Build.Tasks package generates preprocessor directives automatically based on your project configuration, just add this Nuget package to your project and you will get generated constants like `REVIT2025`, `REVIT2025_OR_GREATER`, `REVIT2024_OR_GREATER`. Revit.Build.Tasks are included in templates by default.
 
 ### Examples
 
