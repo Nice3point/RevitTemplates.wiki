@@ -1,17 +1,16 @@
 To write code incompatible with different Revit versions, use the directives **#if**, **#elif**, **#else**, **#endif**.
 
-To write code for the required Revit version, switch the solution configuration to match the condition, otherwise the compiler will mark the code as unused and your IDE's
-autocomplete will not work.
+To write code for the required Revit version, set the solution configuration in your IDE interface to match that version, for example select `Debug R21` for Revit 2021.
 
-Code specific to a particular API version, wrap it in a block:
+Code specific to that API version, wrap in a block:
 
 ```c#
-#if REVIT2021
+#if REVIT2025
     //Your code here
 #endif
 ```
 
-The https://github.com/Nice3point/Revit.Build.Tasks package generates preprocessor directives automatically, just add this Nuget package to your project and you will get generated constants like `REVIT2025`, `REVIT2025_OR_GREATER`.
+The https://github.com/Nice3point/Revit.Build.Tasks package generates preprocessor directives automatically based on your project configuration, just add this Nuget package to your project and you will get generated constants like `REVIT2025`, `REVIT2025_OR_GREATER`, `REVIT2024_OR_GREATER`.
 
 ### Examples
 
@@ -25,6 +24,8 @@ To support the latest APIs in legacy Revit versions:
 #endif
 ```
 
+`#if REVIT2021_OR_GREATER` сompiles a block of code for Revit versions 21, 22, 23 and greater.
+
 To support removed APIs in newer versions of Revit, you can invert the constant:
 
 ```c#
@@ -32,6 +33,8 @@ To support removed APIs in newer versions of Revit, you can invert the constant:
     var builtinCategory = (BuiltInCategory) category.Id.IntegerValue;
 #endif
 ```
+
+`#if !REVIT2023_OR_GREATER` сompiles a block of code for Revit versions 22, 21, 20 and lower.
 
 # Extending/reducing the supported Revit API versions
 
