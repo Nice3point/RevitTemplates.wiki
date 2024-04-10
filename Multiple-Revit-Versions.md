@@ -33,15 +33,17 @@ To support removed APIs in newer versions of Revit, you can invert the constant:
 #endif
 ```
 
-------
+# Extending/reducing the supported Revit API versions
 
-To add support for Revit API versions not included by default in templates, follow the steps below.
+To add support for Revit API versions not included by default in templates or remove it, follow the steps below.
 
 ### Solution configurations
 
 A solution configuration defines which projects in the solution are build, and which project configurations are used for specific projects within the solution.
 
-To build a project for multiple versions of Revit, you need to add configurations for each version.
+To build a project for multiple versions of Revit, you need to add configurations for each version:
+- Open `.sln` file
+- Add the Revit version to the Debug\Release configuration name so that it can be identified
 
 ```xml
 GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -56,13 +58,15 @@ GlobalSection(SolutionConfigurationPlatforms) = preSolution
 EndGlobalSection
 ```
 
+If you want to remove support for some Revit versions from your add-in, do it here as well, delete the unnecessary lines in SolutionConfigurations
+
 ### Project configurations
 
 Project configurations create conditions for building for a specific version.
 
-All projects use the SDK .csproj style
-
-Note: edit the `.csproj` file only manually. Don't use project properties in your IDE.
+To build a project for multiple versions of Revit, similar to SolutionConfiguration, you need to add configurations for each version:
+- Open `.csproj` file
+- Add the Revit version to the Debug\Release configuration name so that it can be identified
 
 ```xml
 <PropertyGroup>
@@ -70,7 +74,9 @@ Note: edit the `.csproj` file only manually. Don't use project properties in you
 </PropertyGroup>
 ```
 
-The configuration of the project must be matched to the configuration of the solution.
+Note: edit the `.csproj` file only manually. Don't use project properties in your IDE.
+
+Then simply map the solution configuration to the project configuration in your IDE interface:
 
 ![](https://user-images.githubusercontent.com/20504884/143718978-f4fc6fd8-a2c8-4a22-bc0f-49d0d542420f.png)
 
@@ -78,11 +84,12 @@ Solution and project configuration names may differ, but the templates use the s
 
 ### Properties
 
-Properties create conditions for automatically adding a right Revit API version, and compiling the project with supported methods and properties specific to that version.
+In the `.csproj` file, add additional properties specifying the framework and Revit version to automatically add the required Revit API version and compile the project with supported methods and properties specific to that version:
 
 ```xml
 <PropertyGroup Condition="$(Configuration.Contains('R19'))">
     <RevitVersion>2019</RevitVersion>
+    <TargetFramework>net48</TargetFramework>
 </PropertyGroup>
 
 <ItemGroup>
