@@ -58,6 +58,8 @@ GlobalSection(SolutionConfigurationPlatforms) = preSolution
 EndGlobalSection
 ```
 
+For example `Debug R19` is the Debug configuration for Revit 2019 version.
+
 If you want to remove support for some Revit versions from your add-in, do it here as well, delete the unnecessary lines in SolutionConfigurations
 
 ### Project configurations
