@@ -7,10 +7,10 @@ More information about dotnet templates: https://github.com/dotnet/templating/wi
 <!-- TOC -->
 # Templates:
 
-* [Revit AddIn](#revit-addin) - template for creating single project add-in.
-* [Revit AddIn Application](#revit-addin-application) - template for creating an empty Revit add-in application.
-* [Revit AddIn Module](#revit-addin-module) - template for creating an empty module for Revit add-in application.
-* [Revit AddIn Solution](#revit-addin-solution) - template for creating a solution for Revit add-ins.
+* [Revit AddIn](#revit-addin) - template for creating single-project add-in.
+* [Revit AddIn Application](#revit-addin-application) - template for creating an empty application for multi-project add-in.
+* [Revit AddIn Module](#revit-addin-module) - template for creating an empty module for multi-project add-in.
+* [Revit AddIn Solution](#revit-addin-solution) - template for creating a solution structure for Revit add-ins.
 <!-- TOC -->
 
 If you are not sure what options to choose when creating a project, keep everything by default, templates uses optimal and frequently used settings. Or explore the samples before you start: https://github.com/Nice3point/RevitTemplates/tree/develop/samples
