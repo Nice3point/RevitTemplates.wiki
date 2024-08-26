@@ -2,6 +2,7 @@
 
 * [Installation](https://github.com/Nice3point/RevitTemplates/wiki/Installation)
 * [Templates](https://github.com/Nice3point/RevitTemplates/wiki/Templates)
+* [Step-by-step Guide](https://github.com/Nice3point/RevitTemplates/wiki/Step-by-step-Guide)
 * [Multiple Revit Versions](https://github.com/Nice3point/RevitTemplates/wiki/Multiple-Revit-Versions)
 * [FAQ](https://github.com/Nice3point/RevitTemplates/wiki/Faq)
 
