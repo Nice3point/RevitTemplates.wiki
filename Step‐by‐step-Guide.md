@@ -131,7 +131,8 @@ Let's customize the build system:
 
 ### Building the Installer:
 
-To create an installer on your local machine, first install the **Nuke** Global Tool: `dotnet tool install Nuke.GlobalTool --global`.
+To create an installer on your local machine, first install the **Nuke** Global Tool: 
+`dotnet tool install Nuke.GlobalTool --global`.
 
 ![изображение](https://github.com/user-attachments/assets/12e25bf2-dfe4-4d84-9108-cc9a7e33322d)
 
