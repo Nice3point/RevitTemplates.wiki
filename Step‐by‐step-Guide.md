@@ -1,7 +1,7 @@
 In this guide, we will walk you through each step of working with templates, from installation to deployment.
 
 You will learn how to create a project, debug an application, and build an installer. All steps are demonstrated using JetBrains Rider IDE. 
-If you’re using Visual Studio, don’t worry—the steps are nearly identical.
+If you’re using Visual Studio, don’t worry — the steps are nearly identical.
 
 ## Table of content:
 
