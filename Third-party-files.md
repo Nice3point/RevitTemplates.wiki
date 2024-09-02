@@ -75,6 +75,5 @@ Remember to use [wildcards](https://docs.microsoft.com/en-us/visualstudio/msbuil
    ┗📜Readme.md
 ```
 
-
 Publishing files disabled by default. To enable it, set `<PublishAddinFiles>true</PublishAddinFiles>`.
 Should only be enabled in projects containing the `.addin` file.
