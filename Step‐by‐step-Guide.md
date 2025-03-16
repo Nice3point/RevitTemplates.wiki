@@ -148,7 +148,7 @@ dotnet tool install Nuke.GlobalTool --global
 
 1. Open the **Readme.md** file in your solution for instructions on building the installer, including publishing to GitHub.
 2. Open a terminal.
-3. Run the `nuke createinstaller` command. Alternatively, you can use the `Run configurations` in Rider to start the build process without using the terminal.
+3. Run the `nuke createinstaller` command. Alternatively, you can use the **Run configurations** in Rider to start the build process without using the terminal.
 
 ![image](https://github.com/user-attachments/assets/dbce742c-f363-4955-8190-d36d92b19a7f)
 
@@ -171,7 +171,7 @@ There are several ways to create a Release, the easiest for beginner developers 
 
    ![image](https://github.com/user-attachments/assets/088388c1-6055-4d21-8d22-70f047d8f104)
 
-For the more advanced, or developers who want more control over releases, there are options to create in the IDE or terminal.
+For the more advanced, or developers who want more control over releases, go to the [publishing](https://github.com/Nice3point/RevitTemplates/wiki/Publishing-the-Release) page.
 
 > [!IMPORTANT]  
 > To create a release, changelog for the release version is required. 
