@@ -12,6 +12,9 @@ The templates contain customized workflows for some popular pipelines.
   * [Creating a new release from Terminal](#creating-a-new-release-from-terminal)
   * [Creating a new release on GitHub](#creating-a-new-release-on-github)
   * [Creating a new release on Azure DevOps](#creating-a-new-release-on-azure-devops)
+* [Dependency conflicts](#dependency-conflicts)
+  * [Dependency isolation](#dependency-isolation)
+  * [Dependency repacking](#dependency-repacking)
 <!-- TOC -->
 
 ## GitHub Actions
@@ -138,3 +141,52 @@ To create releases directly on Azure:
 > Set write permissions in the repository settings, this is a prerequisite for publishing a release.
 
 ![image](https://github.com/user-attachments/assets/378d357a-d99d-4094-a8ca-834babab5554)
+
+## Dependency conflicts
+
+Plugins often use third-party dependencies and plugins from other developers may use these dependencies, but of different versions, causing Revit to conflict and crash.
+There is no way to control this process, so there are several ways to resolve this issue:
+
+### Dependency isolation
+
+Starting with Revit version 2026, it provides dependency isolation in a separate [context](https://learn.microsoft.com/en-us/dotnet/core/dependency-loading/understanding-assemblyloadcontext).
+This helps you to use any version of dependencies, in the same domain.
+
+To enable it, modify the `.addin` manifest:
+
+```xml
+<RevitAddIns>
+    <AddIn Type="Application">
+        <Name>RevitAddin</Name>
+        <Assembly>RevitAddin\RevitAddin.dll</Assembly>
+    </AddIn>
+    <ManifestSettings>
+        <UseRevitContext>False</UseRevitContext>
+        <ContextName>RevitAddin</ContextName>
+    </ManifestSettings>
+</RevitAddIns>
+```
+
+> [!NOTE]  
+> Adding `ManifestSettings` to the manifest for Revit earlier than 2026, will cause a crash.
+> [Revit.Build.Tasks](https://github.com/Nice3point/Revit.Build.Tasks) provides a fix for this issue during project building.
+
+### Dependency repacking
+
+For older Revit versions before 2026, you can use ILRepack, a tool that repacks multiple DLLs into one.
+It does not support repackaging C++ dependencies, and may be unstable in some complex scenarios, so it is not recommended, but it is the only solution.
+
+To enable it, set the `IsRepackable` property to `true`.
+For C++ dependencies or dependencies that cause issues, add to the `RepackBinariesExcludes` property:
+
+```xml
+<PropertyGroup>
+    <IsRepackable Condition="'$(RevitVersion)' &lt; '2026'">true</IsRepackable>
+    <RepackBinariesExcludes>$(AssemblyName).UI.dll;$(AssemblyName).UI.Abstractions.dll</RepackBinariesExcludes>
+</PropertyGroup>
+```
+
+> [!NOTE]  
+> For repacking, third-party packages are used.
+> You can find more detailed documentation about it here
+> [Revit.Build.Tasks](https://github.com/Nice3point/Revit.Build.Tasks) and here [ILRepack](https://www.nuget.org/packages/ILRepack).
