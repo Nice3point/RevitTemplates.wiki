@@ -14,7 +14,7 @@ More information about dotnet templates: https://github.com/dotnet/templating/wi
 <!-- TOC -->
 
 If you are not sure what options to choose when creating a project, keep everything by default, templates uses optimal and frequently used settings. 
-Or [explore](https://github.com/Nice3point/RevitTemplates/tree/develop/samples) the samples before you start.
+Or explore the [samples](https://github.com/Nice3point/RevitTemplates/tree/develop/samples) before you start.
 
 # Revit AddIn
 
@@ -56,7 +56,7 @@ The `Inject dependecies` option instead of creating an IExternalCommand will cre
 After creating a project based on this template, you have to add a `reference` to this project from [Revit AddIn Application](#revit-addin-application)
 
 > [!TIP]  
-> Creating a project without UI based on this template will create a completely empty project, great for writing libraries for your add-in.
+> Creating a project without UI based on this template will create a completely empty project, great for writing util libraries for your add-in.
 
 ![image](https://github.com/Nice3point/RevitTemplates/assets/20504884/28f8e900-34e2-431a-8054-c29f1e901f78)
 
@@ -73,7 +73,7 @@ This template contains:
 - CI\CD setup
 - JetBrains Rider `Run configurations`
 
-> [!WARNING]  
+> [!IMPORTANT]  
 > When creating a solution, be sure to check the box **Put solution and project in the same directory**.
 
 > [!IMPORTANT]  
@@ -85,10 +85,10 @@ And you have to create all plugins in produced solution, in the `source` folder.
 Nuke is used to build a project for various configurations. In this case, for all specified Revit versions. It also allows you to automate other secondary processes, create an
 installer, post news on Twitter after build, order pizza, etc.
 
-> [!NOTE]  
-> You do not need to use Nuke to debug the project, it is only necessary for the release.
-
 More details about Nuke [here](https://github.com/nuke-build/nuke).
+
+> [!NOTE]  
+> You don't need to use Nuke to debug the project, it is only necessary for the release.
 
 ### Installer
 
