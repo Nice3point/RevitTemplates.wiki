@@ -2,7 +2,7 @@
 It allows you to quickly and easily publish your add-in to the `%AppData%\Autodesk\Revit\Addins` folder, from where Revit will automatically load the add-in on startup.
 The same is required to create an MSI installer.
 
-By default, the `.dll` and `.addin` files are copied to the publish folder. 
+By default, the `.dll` and `.addin` files are copied to the `publish` folder. 
 If you need to include additional files, such as configurations or family files, include them in the `Content` item.
 
 ## Tagging third-party files
@@ -55,6 +55,14 @@ Remember to use [wildcards](https://docs.microsoft.com/en-us/visualstudio/msbuil
 - `Resources\**\**` - all files in the `Resources` folder and all its subfolders.
 - `Resources\**\*\*.png` - all files with extension `.png` in the `Resources` folder and all its subfolders.
 
+## Publishing
+
+Publishing files disabled by default.
+To enable it, set `<PublishRevitAddin>true</PublishRevitAddin>` or `<DeployRevitAddin>true</DeployRevitAddin>`.
+
+> [!NOTE]
+> Publishing should only be enabled in the main project containing the `.addin` file.
+
 ## Result
 
 ```text
@@ -74,6 +82,3 @@ Remember to use [wildcards](https://docs.microsoft.com/en-us/visualstudio/msbuil
    ┣📜RevitAddIn.dll
    ┗📜Readme.md
 ```
-
-Publishing files disabled by default. To enable it, set `<PublishAddinFiles>true</PublishAddinFiles>`.
-Should only be enabled in projects containing the `.addin` file.
