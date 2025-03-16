@@ -1,8 +1,4 @@
-﻿RevitTemplates includes the [Revit.Build.Tasks](https://github.com/Nice3point/Revit.Build.Tasks) package.
-It allows you to quickly and easily publish your add-in to the `%AppData%\Autodesk\Revit\Addins` folder, from where Revit will automatically load the add-in on startup.
-The same is required to create an MSI installer.
-
-By default, the `.dll` and `.addin` files are copied to the `publish` folder. 
+﻿By default, the `.dll` and `.addin` files are included for publishing.
 If you need to include additional files, such as configurations or family files, include them in the `Content` item.
 
 ## Tagging third-party files
@@ -55,12 +51,18 @@ Remember to use [wildcards](https://docs.microsoft.com/en-us/visualstudio/msbuil
 - `Resources\**\**` - all files in the `Resources` folder and all its subfolders.
 - `Resources\**\*\*.png` - all files with extension `.png` in the `Resources` folder and all its subfolders.
 
-## Publishing
+## Publishing files
+
+Publishing is used to create a package of files used by the installers, as well as for local debugging of your add-in.
+
+> [!NOTE]  
+> For publishing, a third-party package is used.
+> You can find more detailed documentation about it here: [Revit.Build.Tasks](https://github.com/Nice3point/Revit.Build.Tasks)
 
 Publishing files disabled by default.
 To enable it, set `<PublishRevitAddin>true</PublishRevitAddin>` or `<DeployRevitAddin>true</DeployRevitAddin>`.
 
-> [!NOTE]
+> [!NOTE]  
 > Publishing should only be enabled in the main project containing the `.addin` file.
 
 ## Result

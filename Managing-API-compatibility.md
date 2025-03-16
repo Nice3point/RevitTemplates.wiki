@@ -91,9 +91,6 @@ To add or remove support:
 - Open `.csproj` file
 - Add or remove configurations for Debug and Release builds.
 
-> [!IMPORTANT]  
-> Edit the `.csproj` file only manually, IDEs often break configurations.
-
 Example:
 
 ```xml
@@ -103,13 +100,16 @@ Example:
 </PropertyGroup>
 ```
 
+> [!IMPORTANT]  
+> Edit the `.csproj` file only manually, IDEs often break configurations.
+
 Then simply map the solution configuration to the project configuration:
 
 ![image](https://github.com/user-attachments/assets/9f357ded-d38c-4f0a-a21f-152de75f4abc)
 
 Solution and project configuration names may differ, this example uses the same naming style to avoid confusion.
 
-Then specify the framework and Revit version for each configuration, update the .csproj file with the following:
+Then specify the framework and Revit version for each configuration, update the `.csproj` file with the following:
 
 ```xml
 <PropertyGroup Condition="$(Configuration.Contains('R26'))">
@@ -125,7 +125,7 @@ To support CI/CD pipelines and build a project for Revit versions not installed 
 > [!NOTE]   
 > Revit API dependencies are available in the [Revit.API](https://github.com/Nice3point/RevitApi) repository.
 
-The Nuget package version must include wildcards `Version="$(RevitVersion).*"` to automatically include adding a right package version, depending on the selected solution
+The Nuget package version must include wildcards `Version="$(RevitVersion).*"` to automatically include adding a specific package version, depending on the selected solution
 configuration.
 
 ```xml
