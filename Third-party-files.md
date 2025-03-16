@@ -62,7 +62,7 @@ Publishing is used to create a package of files used by the installers, as well 
 Publishing files disabled by default.
 To enable it, set `<PublishRevitAddin>true</PublishRevitAddin>` or `<DeployRevitAddin>true</DeployRevitAddin>`.
 
-> [!NOTE]  
+> [!IMPORTANT]  
 > Publishing should only be enabled in the main project containing the `.addin` file.
 
 ## Result
