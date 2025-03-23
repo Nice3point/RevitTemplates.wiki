@@ -182,7 +182,7 @@ For C++ dependencies or dependencies that cause issues, add to the `RepackBinari
 ```xml
 <PropertyGroup>
     <IsRepackable Condition="'$(RevitVersion)' &lt; '2026'">true</IsRepackable>
-    <RepackBinariesExcludes>$(AssemblyName).UI.dll;$(AssemblyName).UI.Abstractions.dll</RepackBinariesExcludes>
+    <RepackBinariesExcludes>$(AssemblyName).UI.dll;System*.dll</RepackBinariesExcludes>
 </PropertyGroup>
 ```
 

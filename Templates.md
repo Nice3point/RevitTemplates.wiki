@@ -76,7 +76,7 @@ This template contains:
 > [!IMPORTANT]  
 > When creating a solution, be sure to check the box **Put solution and project in the same directory**.
 
-> [!IMPORTANT]  
+> [!TIP]  
 > The solution template should be used before the project templates (if you need it).
 And you have to create all plugins in produced solution, in the `source` folder.
 
