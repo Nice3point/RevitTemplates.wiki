@@ -52,7 +52,7 @@ Your project is now ready to launch.
 ### Configuring the Solution:
 
 1. Choose the appropriate solution configuration to compile for a specific Revit version.
-2. **Debug R25** compiles the solution for Revit 2025. The last two digits indicate the Revit [version](https://github.com/Nice3point/RevitTemplates/wiki/Multiple-Revit-Versions).
+2. **Debug R25** compiles the solution for Revit 2025. The last two digits indicate the Revit [version](https://github.com/Nice3point/RevitTemplates/wiki/Managing-API-compatibility).
 3. **Run configurations** determine which application starts when debugging. Select your main application.
 4. Start debugging by clicking the appropriate button. Revit will launch automatically.
 
@@ -60,7 +60,7 @@ Your project is now ready to launch.
 
 ### Debugging:
 
-Debugging is seamless, with no additional setup required. To debug:
+Debugging is pretty simple, without any additional setup. To debug:
 
 1. Set a breakpoint where you need to inspect the code.
 2. Click the add-in button in the Revit ribbon.
@@ -181,8 +181,8 @@ To update the changelog:
 1. Navigate to the solution root.
 2. Open the file **Changelog.md**.
 3. Add a section for your version. The version separator is the `#` symbol.
-4. Specify the release number e.g. `# 1.0.0` or `# 25.01.01 v1.0.0`, the format does not matter, the main thing is that it contains the version.
-5. In the lines below, write a changelog for your version, style to your taste. For example, you will find changelog for version 1.0.0, do the same.
+4. Specify the release number e.g. `# 1.0.0` or `# Release v1.0.0`, the format does not matter, the main thing is that it contains the version.
+5. In the lines below version, write a changes for this version. Style to your taste. For example, you will find changelog for version 1.0.0, do the same.
 
 ---
 
