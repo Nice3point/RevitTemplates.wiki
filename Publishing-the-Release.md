@@ -5,40 +5,21 @@ The templates contain customized workflows for some popular pipelines.
 ## Table of content
 
 <!-- TOC -->
-* [GitHub Actions](#github-actions)
-* [Azure DevOps](#azure-devops)
-* [Publish a new Release](#publish-a-new-release)
-  * [Creating a new release from IDE](#creating-a-new-release-from-ide)
-  * [Creating a new release from Terminal](#creating-a-new-release-from-terminal)
-  * [Creating a new release on GitHub](#creating-a-new-release-on-github)
+* [Publishing Releases](#publishing-releases)
+  * [Updating the Changelog](#updating-the-changelog)
+  * [Creating a new Release from the JetBrains Rider](#creating-a-new-release-from-the-jetbrains-rider)
+  * [Creating a new Release from the Terminal](#creating-a-new-release-from-the-terminal)
+  * [Creating a new Release on GitHub](#creating-a-new-release-on-github)
   * [Creating a new release on Azure DevOps](#creating-a-new-release-on-azure-devops)
 * [Dependency conflicts](#dependency-conflicts)
   * [Dependency isolation](#dependency-isolation)
   * [Dependency repacking](#dependency-repacking)
 <!-- TOC -->
 
-## GitHub Actions
+## Publishing Releases
 
-Features:
-
-- Compiling the Solution for different Revit versions
-- Creating a multi-version installer
-- Publishing a release
-- Attaching files to a Release
-- Attaching the changelog to a Release
-
-## Azure DevOps
-
-Features:
-
-- Compiling the Solution for different Revit versions
-- Creating a multi-version installer
-- Publishing artifacts with released files
-
-## Publish a new Release
-
-Releases are managed by creating new Git tags.
-Tags act as unique identifiers for specific versions, with the ability to roll back to earlier versions.
+Releases are managed by creating new [Git tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging).
+A tag in Git used to capture a snapshot of the project at a particular point in time, with the ability to roll back to a previous version.
 
 Tags must follow the format `version` or `version-stage.n.date` for pre-releases, where:
 
@@ -64,9 +45,22 @@ For example:
 | Beta    | 1.0.0-beta.2.20250101  |
 | Release | 1.0.0                  |
 
-### Creating a new release from IDE
+### Updating the Changelog
 
-Publishing a release begins with the creation of a new tag:
+For releases, changelog for the release version is required.
+
+To update the changelog:
+
+1. Navigate to the solution root.
+2. Open the file **Changelog.md**.
+3. Add a section for your version. The version separator is the `#` symbol.
+4. Specify the release number e.g. `# 1.0.0` or `# 25.01.01 v1.0.0`, the format does not matter, the main thing is that it contains the version.
+5. In the lines below, write a changelog for your version, style to your taste. For example, you will find changelog for version 1.0.0, do the same.
+6. Make a commit.
+
+### Creating a new Release from the JetBrains Rider
+
+JetBrains provides a handy UI for creating a tag, it can be created in a few steps:
 
 1. Open JetBrains Rider.
 2. Navigate to the **Git** tab.
@@ -80,9 +74,9 @@ Publishing a release begins with the creation of a new tag:
 
    ![image](https://github.com/user-attachments/assets/b2349264-dd76-4c21-b596-93110f1f16cb)
 
-   This process will trigger the Release workflow and create a new release on GitHub.
+   This process will trigger the Release workflow and create a new Release on GitHub.
 
-### Creating a new release from Terminal
+### Creating a new Release from the Terminal
 
 Alternatively, you can create and push tags using the terminal:
 
@@ -97,8 +91,11 @@ Alternatively, you can create and push tags using the terminal:
    ```shell
    git push origin 'version'
    ```
-   
-### Creating a new release on GitHub
+
+> [!NOTE]  
+> The tag will reference your current commit, so verify you're on the correct branch and have fetched latest changes from remote first.
+
+### Creating a new Release on GitHub
 
 To create releases directly on GitHub:
 
@@ -111,19 +108,8 @@ To create releases directly on GitHub:
 
 > [!IMPORTANT]  
 > Set write permissions in the repository settings, this is a prerequisite for publishing a release.
-
-![image](https://github.com/user-attachments/assets/2f1a37dc-d870-4d0d-949e-b5c8e2c34e57)  
-
-> [!IMPORTANT]  
-> To create a release, changelog for the release version is required.
-
-To update the changelog:
-
-1. Navigate to the solution root.
-2. Open the file **Changelog.md**.
-3. Add a section for your version. The version separator is the `#` symbol.
-4. Specify the release number e.g. `# 1.0.0` or `# Release v1.0.0`, the format does not matter, the main thing is that it contains the version.
-5. In the lines below, write a changelog for your version, style to your taste. For example, you will find changelog for version 1.0.0, do the same.
+> 
+> ![image](https://github.com/user-attachments/assets/2f1a37dc-d870-4d0d-949e-b5c8e2c34e57)  
 
 ### Creating a new release on Azure DevOps
 
@@ -139,8 +125,8 @@ To create releases directly on Azure:
 
 > [!IMPORTANT]  
 > Set write permissions in the repository settings, this is a prerequisite for publishing a release.
-
-![image](https://github.com/user-attachments/assets/378d357a-d99d-4094-a8ca-834babab5554)
+> 
+> ![image](https://github.com/user-attachments/assets/378d357a-d99d-4094-a8ca-834babab5554)
 
 ## Dependency conflicts
 

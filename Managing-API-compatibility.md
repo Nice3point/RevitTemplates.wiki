@@ -67,7 +67,7 @@ To support multiple Revit versions:
 
 Example:
 
-```xml
+```text
 GlobalSection(SolutionConfigurationPlatforms) = preSolution
     Debug R24|Any CPU = Debug R24|Any CPU
     Debug R25|Any CPU = Debug R25|Any CPU
