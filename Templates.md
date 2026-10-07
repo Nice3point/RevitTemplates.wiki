@@ -1,6 +1,6 @@
-All templates are fully supported by .Net, and you can use them in your favourite IDE, such as **Visual Studio**, **JetBrains Rider** or CLI.
+All templates are fully supported by .NET, and you can use them in your favourite IDE, such as **Visual Studio**, **JetBrains Rider** or CLI.
 
-These templates supports Revit 2021-2026 versions out of the box and can be extended without any limitations.
+The templates support Revit 2023-2027 out of the box and can be extended without any limitations.
 
 More information about dotnet templates: https://github.com/dotnet/templating/wiki
 
@@ -11,6 +11,7 @@ More information about dotnet templates: https://github.com/dotnet/templating/wi
 *   [Revit AddIn](#revit-addin) - template for creating single-project add-in.
 *   [Revit AddIn Application](#revit-addin-application) - template for creating an empty application for multi-project add-in.
 *   [Revit AddIn Module](#revit-addin-module) - template for creating an empty module for multi-project add-in.
+*   [Revit Service Defaults](#revit-service-defaults) - template for creating a common configuration project for multi-project add-in.
 *   [Revit AddIn Solution](#revit-addin-solution) - template for creating a solution structure for Revit add-ins.
 *   [Revit Benchmark](#revit-benchmark) - template for creating performance benchmarks for Revit API.
 *   [Revit Test](#revit-test) - template for creating unit tests for Revit API.
@@ -41,9 +42,10 @@ Option for developers who want to create a distributed scalable application.
 
 This template creates a main empty application containing only the entry point file and `.addin` manifest.
 
-Optionally, you can enable dependency injection and support, where this application becomes a dependency provider for other modules.
+Optionally, you can enable dependency injection, where this application becomes a dependency provider for other modules.
+For Logging, diagnostics and the rest of the shared configuration add [Revit Service Defaults](#revit-service-defaults).
 
-> \[!NOTE]\
+> \[!NOTE]
 > Project based on this template should be used to combine all modules and connect them to the Revit ribbon, and it should not contain business logic if you plan to create a modular application.
 
 ![image](https://github.com/user-attachments/assets/8780b0e0-22ce-40b7-b970-fa3acd3f723e)
@@ -57,10 +59,31 @@ This template creates an empty module with or without user interface, containing
 
 After creating a project based on this template, you have to add a `reference` to this project from [Revit AddIn Application](#revit-addin-application)
 
-> \[!TIP]\
+> \[!TIP]
 > Creating a project without UI based on this template will create a completely empty project, great for writing util libraries for your add-in.
 
 ![image](https://github.com/user-attachments/assets/abedaa19-5e66-41f2-bedb-f43c5dac1d06)
+
+# Revit Service Defaults
+
+Suitable for modular add-ins.
+Option for developers who want one service configuration for the application and all its modules.
+
+The template follows the idea of the [.NET Aspire service defaults](https://learn.microsoft.com/dotnet/aspire/fundamentals/service-defaults): one project holds every service registration the application and its modules share, and a single `AddServiceDefaults` method applies it.
+The template provides logging and diagnostics out of the box.
+Serialization, HTTP clients, options, and any other shared registration are added to the same project.
+The method is declared in the namespace of the host builder, and you call it without an extra `using` directive.
+
+After creating a project based on this template, add a `reference` to this project from [Revit AddIn Application](#revit-addin-application) and call `AddServiceDefaults` in the host:
+
+```c#
+builder.AddServiceDefaults();
+```
+
+A module references the project too when it consumes a shared type, such as a serializer context.
+
+> \[!IMPORTANT]
+> Choose the same `Dependency Injection` option the application was created with, it selects the type the defaults are applied to.
 
 # Revit AddIn Solution
 
@@ -72,13 +95,14 @@ This template contains:
 *   `ModularPipelines` build system
 *   Installer project, that generates an **.msi** package
 *   Auxiliary files such as `.gitignore`, `CHANGELOG.md` which are usually created in each solution. `README.md` contains documentation and instructions for building the project.
+*   Code style in `.editorconfig` and the LF line-ending policy in `.gitattributes`
 *   CI\CD setup
 *   JetBrains Rider `Run configurations`
 
-> \[!IMPORTANT]\
+> \[!IMPORTANT]
 > When creating a solution, be sure to check the box **Put solution and project in the same directory**.
 
-> \[!TIP]\
+> \[!TIP]
 > The solution template should be used before the project templates (if you need it).
 > And you have to create all plugins in the produced solution, in the `source` folder.
 
@@ -89,12 +113,17 @@ It also allows you to automate other secondary processes, create an installer, g
 
 More details about ModularPipelines [here](https://github.com/thomhurst/ModularPipelines).
 
-> \[!NOTE]\
+> \[!NOTE]
 > You don't need to use the build system for the add-ins directly, it's only needs for publishing Releases.
 
 ### Installer
 
 WixSharp was chosen as the installer, it is based on a console application, this helps to make the creation of the installer automated and connect it to the build system.
+
+The build writes a manifest with the published add-in for every Revit version, and the `installer` project builds a per-user and a per-machine **.msi** package from it.
+
+Set the upgrade code of the product in the `Installer` section of `build/appsettings.json`.
+Keep the same code for every release: a release with the same code upgrades the installed product, and a release with a new code is installed side by side with it.
 
 More details about WixSharp [here](https://github.com/oleg-shilo/wixsharp).
 
@@ -108,6 +137,12 @@ This template is based on the [BenchmarkDotNet](https://github.com/dotnet/Benchm
 
 The template is pre-configured to run benchmarks in the Revit thread and reflect real-world API usage.
 It supports multiple Revit versions, and you can compare the performance of different versions of Revit API in one benchmark.
+
+The project runs through `BenchmarkSwitcher`, and command-line arguments select the benchmarks to run:
+
+```shell
+dotnet run -c Release.R27 -- --filter '*'
+```
 
 # Revit Test
 
